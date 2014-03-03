@@ -9,7 +9,8 @@ Eine NPC Siedlung kann nicht:
 * 	Selbständig bauen (Erweiterung der Siedlung)
 * 	Strategische Ziele verfolgen
 <br>
-In Phase 2 treten die NPC Settlements in eine kleine Konkurrenzsituation zu den Player Siedlungen.<br>
+<br>
+In **Phase 2** treten die NPC Settlements in eine kleine Konkurrenzsituation zu den Player Siedlungen.<br>
 <br>
 Die Siedlung kann:
 * 	Units bauen
@@ -20,7 +21,7 @@ Eine NPC Siedlung kann nicht:
 * 	Strategische Ziele verfolgen
 <br>
 <br>
-In einer Phase 3 soll dies noch stärker betont werden.<br>
+In einer **Phase 3** soll dies noch stärker betont werden.<br>
 <br>
 Eine NPC Siedlung kann :
 * 	Strategische Ziele verfolgen
