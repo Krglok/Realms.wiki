@@ -31,16 +31,16 @@ Oder eine Handelsauftrag:<br>
 Der Spieler kann sein Settlement selbstständig erweitern und neue Gebäude bauen und in das Settlement übernehmen. Er muß natürlich die Baubedingungen von HeroStronghold dabei beachten. Da diese ziemlich locker sind ist es möglich unterschiedlichste Häuser und damit unterschiedlich gestaltete Siedlungen zu bauen.<br>
 
 Es gibt zwei Modi um die Settlements zu erstellen und zu verwalten:<br>
-•	Player Mode
-•	NPC Mode
+* •	Player Mode
+* •	NPC Mode
 
 Im NPC Mode verwaltet sich das Settlement selbstständig und verfolgt einfache Ziele.<br>
 Zur Verwaltung sind Manager vorhanden, die jeweils einen Aspekt abdecken.<br>
-•	Settle Manager, überwacht die Ziele und gibt den anderen Managern Komanndos
-•	Craft Manager, steuert und überwacht die Produktion
-•	Build Manager, steuert und überwacht den Neubau von Gebäuden
-•	Trade Manager, steuert und überwacht den Handel
-•	Map Manager, erstellt eine Karte des Settlement und sucht nach Landmarken
+* •	Settle Manager, überwacht die Ziele und gibt den anderen Managern Komanndos
+* •	Craft Manager, steuert und überwacht die Produktion
+* •	Build Manager, steuert und überwacht den Neubau von Gebäuden
+* •	Trade Manager, steuert und überwacht den Handel
+* •	Map Manager, erstellt eine Karte des Settlement und sucht nach Landmarken
 
 
 ### Optionen:
@@ -58,10 +58,10 @@ Die Settlements und die millitärischen Gebäude produzieren und sammeln Macht (
 Diese Macht wird gebraucht um Units herzustellen.<br>
 Im Settlement können millitärische Gebäude gebaut werden. <br>
 Diese Gebäude produzieren Soldaten (Units), die unterschiedliche Aufgaben übernehmen können.
-•	Verteidigung des Settlement, dies geht automatisch, wenn ein Angriff erfolgt
-•	Regimenter erstellen und mit Soldaten auffüllen
-•	Regimenter in Stellung bringen (Move/Camp)
-•	Angriff auf ein Settlement
+* •	Verteidigung des Settlement, dies geht automatisch, wenn ein Angriff erfolgt
+* •	Regimenter erstellen und mit Soldaten auffüllen
+* •	Regimenter in Stellung bringen (Move/Camp)
+* •	Angriff auf ein Settlement
 
 Hinweis: Wenn die Power eines Settlement auf 0 geht, dann ist das Settlement erobert ! Der alte Owner wird gelöscht und der Eroberer kann sich zum Owner machen. Dies ist eine der wenige Gelegenheiten der Owner eines bestehenden Settlements zu werden.<br>
 
@@ -83,9 +83,9 @@ Ein  Settlement ist solange Freiwild, wie sie nicht zu einem Reich gehören. Sob
 ## Phase 3
 In Phase 3 sind Erweiterungen angedacht, die jetzt noch gar nicht enthalten sind.<br>
 
-•	Erweiterte Gebäude
-•	Neue Einflüsse (Religion, Bildung etc.)
-•	
+* •	Erweiterte Gebäude
+* •	Neue Einflüsse (Religion, Bildung etc.)
+* •	
 
 
 
