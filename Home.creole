@@ -1,5 +1,3 @@
-== Realms ==
-
 Plugin for managing **//Realms//** and **//Settlements//**. Do NO protections on its own . 
 
 Establish some Buildings . Then create a Settlement .  Support the Settlers with money and Resources. The Settlement will grow and produce their supply. The settlers will love you.  Trade with other Settlements and make some money. 
