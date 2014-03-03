@@ -8,6 +8,8 @@ Build up some military units .Create more settlements and build up a kingdom.
 
 **This is a Beta Version !!**  At this time only documentation in German available sorry :(
 
+See the plugin homepage for the [[http://dev.bukkit.org/bukkit-plugins/realms/|english version]]
+
 === History ===
 
 Based on the ideas of Dominion from Pico52 i created this plugin.
