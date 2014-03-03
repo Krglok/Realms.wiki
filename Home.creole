@@ -6,7 +6,7 @@ Build up some military units .Create more settlements and build up a kingdom.
 
 **That's the way of Realms.**
 
-**This is a Beta Version !!**  At this time only documentation in German available sorry :(
+**This is a Beta Version !!**  At this time only documentation in [[German Home|German]] available sorry :(
 
 See the plugin homepage at http://dev.bukkit.org/bukkit-plugins/realms/ for the english version.
 
