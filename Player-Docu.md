@@ -21,11 +21,13 @@ Each command has several `subcommands` and `parameters`
 * double are numbers with <.> separator
 * Type = are UPPERCASE text. (SettleType, BuildingType  etc.)
 
+Some objects can have a name, like settlement, regiment, lehen, kingdom. this name mus be **_unique_**, because Herostronghold store superregions by name !
+
 More information found  separated in section:
-* [[http://dev.bukkit.org/bukkit-plugins/realms/pages/player/player-interaction/|Player Interaction]]
-* [[http://dev.bukkit.org/bukkit-plugins/realms/pages/player/commands/|Player commands]]
-* [[http://dev.bukkit.org/bukkit-plugins/realms/pages/player/reputation/|Reputation]]
-* [[http://dev.bukkit.org/bukkit-plugins/realms/pages/player/beginner-instruction/|Beginner instruction]]
-* [[http://dev.bukkit.org/bukkit-plugins/realms/pages/player/help/|Help]]
+* [Player Interaction]
+* [Player commands]
+* [Reputation]
+* [Beginner instruction]
+* [Help]
 
 For concept description [read](https://github.com/Krglok/Realms/wiki/settlement) the descrition for the player and admin
