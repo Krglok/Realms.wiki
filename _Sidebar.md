@@ -9,4 +9,4 @@
 * [Settlement](https://github.com/Krglok/Realms/wiki/settlement)
  * [Concept of settlement](https://github.com/Krglok/Realms/wiki/concept_of_settlement)
 * Appendix
- * [Player commands](https://github.com/Krglok/Realms/wiki/command)
+ * [Player commands](https://github.com/Krglok/Realms/wiki/commands)
