@@ -51,4 +51,35 @@ The plugin has only a few permissions. The permissions are mostly not necessary 
 * **realms.admin**   give the admin commands without a op
 * **realms.use**  give a commands to normal users
 
+=== Ingame help ===
+All commands have a description text. When you type in the command with out the parameters a hint text will be shown in the chat.
+
+some helpful lists available:
+* /realms BUILDINGLIST [page] {WORD} , Show a list of BuildPlans for the BuildManager. Not all Plans may available !
+
+* /realms BUILDING {BUILDINGTYPE} , Show construction details of BuildingType. If no BuildingType a List of Buildings shown.
+ 
+* /realms BOOKLIST {page} , list the books in sektion 0 . The section 0 nbooks are not linked to an settlement  
+For settlement books use the book list of a bibliothek building .
+   
+* /realms PRICELIST {page}, show the pricelist  All items are listed in the central pricelist. The list has many pages. 
+ 
+* /realms MAP [page]  ,  Init the dynmap label for realms .  Settlements, Lehen  
+  
+ 
+* /realms PRODUCTION {BUILDINGTYPE} , Show production details of BuildingType. If no BuildingType a List of Buildings shown.
+
+* /realms RECIPES [group {page}, Show the list of recipes for WORKSHOP 
+** 1 = tools
+** 2 = weapons 
+** 3 = armors 
+** 4 = materials 
+** 5 = builds 
+** 6 = ores 
+** 7 = valuables 
+** 8 = raws 
+** 9 = foods 
+  
+* /realms SETTLEMENT {SettlementType} , Show construction details of SettleType. If no SettleType a List is shown.
+ 
 
