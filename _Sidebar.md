@@ -13,3 +13,4 @@
  * [Player commands](https://github.com/Krglok/Realms/wiki/commands)
  * [Admin commands](https://github.com/Krglok/Realms/wiki/Admin commands)
  * [Pricelist](https://github.com/Krglok/Realms/wiki/pricelist)
+ * [Buildinglist](https://github.com/Krglok/Realms/wiki/buildinglist)
