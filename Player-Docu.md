@@ -6,28 +6,20 @@ This part of the documentation is the handbook for the player. To use the descri
 
 you need the permission `realms.user`
 
+There are some basic information you need to use the plugin. **At first commands!!**
 
-There are some basic information you need to use the plugin. //At first commands!!
+Each command has several `subcommands` and `parameters`
 
-Each command has several subcommands and parameters
+`/<Command> <SubCommand> <Parameter>`
 
-/<Command> <SubCommand> <Parameter>
-
-The command and subcommand are case insensitive !
-
-The parameter are CaseSensiTive.
-
-In some commands the itemname is required. The itemname is the internal Materialname of Minecraft. No data values are supported !
-
-LOG is equal to  LOG:1 , LOG:2 , LOG:3 
-
-boolean are flag = true/false
-
-integer are numbers
-
-double are numbers with <.> separator
-
-Type = are UPPERCASE text.
+* The command and subcommand are **NOT** case insensitive !
+* The parameter are CaseSensiTive.
+* In some commands the itemname is required. The itemname is the internal Materialname of Minecraft. No data values are supported !
+ * LOG is equal to  LOG:1 , LOG:2 , LOG:3 
+* boolean are flag = true/false
+* integer are numbers
+* double are numbers with <.> separator
+* Type = are UPPERCASE text. (SettleType, BuildingType  etc.)
 
 More information found  separated in section:
 * [[http://dev.bukkit.org/bukkit-plugins/realms/pages/player/player-interaction/|Player Interaction]]
