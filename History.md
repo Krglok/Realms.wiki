@@ -27,9 +27,9 @@
 
 10.12.2014 Kingdom and Owner redesign and test
 
-21.12.2014 Knowledgetree and achievements
+21.12.2014 Knowledgetree, achievements, and reputation. Player can donate to settlement and trade with settlement
 
-01.19.2015 Individual NPC lifecycle and work cycle
+01.19.2015 Individual NPC lifecycle and work cycle, redesign of prodution process, consumption, birthrate and deathrate
 
 02.23.2015 Individual Unit and Raider Regiment with automatic control (simple AI)
 
