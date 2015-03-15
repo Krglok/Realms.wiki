@@ -29,6 +29,7 @@ Based on experience with HeroStronghold.
 * Players can support the settlement(s) and gain reputation
 * Player can use their reputation to buy houses and assume a settlement
 * The player can build there own buildings and integrate them into a settlement
+* NPC raider that travel around and rob the settlements
 
 
 === Commands ===
