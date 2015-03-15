@@ -2,7 +2,9 @@ This is a complex plugin, it cannot be managed by click or try and error.
 
 The admin and the player must read the command help [Player Commands](https://github.com/Krglok/Realms/wiki/commands)  or [Admin Commands](https://github.com/Krglok/Realms/wiki/Admin%20commands)
 
-This part of the documentation is the handbook for the player. To use the descriped command and workflow you need the permission //realms.user// 
+This part of the documentation is the handbook for the player. To use the descriped command and workflow.
+
+you need the permission `realms.user`
 
 
 There are some basic information you need to use the plugin. //At first commands!!
