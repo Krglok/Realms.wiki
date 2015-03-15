@@ -1,6 +1,6 @@
 * [Home](https://github.com/Krglok/Realms/wiki)
 * [Overview](https://github.com/Krglok/Realms/wiki/Overview)
-* * [Phase 1](https://github.com/Krglok/Realms/wiki/phase1)
+ * [Phase 1](https://github.com/Krglok/Realms/wiki/phase1)
 * * [Phase 2](https://github.com/Krglok/Realms/wiki/phase2)
 * * [Phase 3](https://github.com/Krglok/Realms/wiki/phase3)
 * * [Objects](https://github.com/Krglok/Realms/wiki/objects)
