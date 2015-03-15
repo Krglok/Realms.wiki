@@ -4,7 +4,7 @@ The NPC have certain properties that they need for their lives in realms. An NPC
 The NPC will only be visible if a player is nearby. Only then will their actions and activities in the Minecraft world are running. This sometimes means that the NPC indeed do something, but are not visible. Then I have only a limited impact and I think I do not want to change the server is not overloaded.
 
 There are different type of NPC that in certain areas of life and act. Sometimes the NPC move from one area to another.
-* Settlers, this is the default NPC. He lives in settlements and follows its lifecycle {linkID = 2010}.
+* Settlers, this is the default NPC. He lives in settlements and follows its lifecycle.
 * Manager, a special settlers, which controls the development and managed. There are several types of managers.
 * Homeless, a special settlers who became a beggar, has left the village and lives in an independent group or Horde.
 * Noble, a noble NPC. He is the owner of a fief and follows a self Lifcycle
