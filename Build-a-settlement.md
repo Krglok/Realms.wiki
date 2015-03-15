@@ -109,7 +109,7 @@ This means that the settlement must produce a wide range of raw materials.
 _see also Building rules._
 
 
-##special products
+##Special products
 The special products are manufactured in a substantially WORKSHOP building.
 In a workshop, all objects are created, for which there is no specific building.
 e.g. FENCE,
