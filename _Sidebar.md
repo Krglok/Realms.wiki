@@ -11,3 +11,5 @@
  * [Build a settlement](https://github.com/Krglok/Realms/wiki/build a settlement)
 * Appendix
  * [Player commands](https://github.com/Krglok/Realms/wiki/commands)
+ * [Admin commands](https://github.com/Krglok/Realms/wiki/Admin commands)
+ * [Pricelist](https://github.com/Krglok/Realms/wiki/pricelist)
