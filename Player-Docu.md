@@ -13,8 +13,8 @@ Each command has several `subcommands` and `parameters`
 `/<Command> <SubCommand> <Parameter>`
 
 * The command and subcommand are **NOT** case insensitive !
-* The parameter are CaseSensiTive.
-* In some commands the itemname is required. The itemname is the internal Materialname of Minecraft. No data values are supported !
+* The parameter are **CaseSensiTive**.
+* In some commands a itemname is required. The itemname is the internal **_Materialname_** of Minecraft. No data values are supported !
  * LOG is equal to  LOG:1 , LOG:2 , LOG:3 
 * boolean are flag = true/false
 * integer are numbers
