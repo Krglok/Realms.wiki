@@ -27,7 +27,7 @@ It is not enough work for the settlers there and they will eventually starve. Th
 
 So it is necessary to provide enough Workplace that promote development. Basically, the production should be developed that have a positive factor in the biomes.
 
-_/ Settle BIOME [settleID] {page}_ , This commanded you can read the factors of production of the settlement.
+_/ Settle BIOME [settleID] {page}_ , With this command you can read the factors of production of the settlement.
 
 A good choice for a settlement in the Biome is PLAINS:
 * WHEAT 1x additional
