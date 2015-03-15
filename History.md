@@ -2,7 +2,9 @@
 
 12/11/2013 Start of the project
 
-21/01/2014 plugin redesign Commands Runs Successfully completed 1/23/2014 Builder test for building Completed 
+21/01/2014 plugin redesign Commands Runs Successfully completed 
+
+1/23/2014 Builder test for building Completed 
 
 01/29/2014 BuildManager test successfully Plugin Tested 
 
