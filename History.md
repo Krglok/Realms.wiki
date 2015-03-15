@@ -31,5 +31,5 @@
 
 01.19.2015 Individual NPC lifecycle and work cycle
 
-02.23.2015 Individual Unit and Raider Regiment
+02.23.2015 Individual Unit and Raider Regiment with automatic control (simple AI)
 
