@@ -13,7 +13,11 @@
 
 02.12.2014 new instructions for the use of items and Sign
 
-14/02/2014 Build plan import of TMX files
+14.02.2014 Build plan import of TMX files
+
+20.03.2014 Training simple units
+
+09.06.2014 Regiment, raid and battle
 
 ##Phase 2
 
@@ -21,9 +25,11 @@
 
 15.10.2014 To get ahead, I have asked the decoupling back and small redesign introduced measures to make an update to 1.8 and to take the next step Kingdom Owner and Lehen.
 
-10/12/2014 Kingdom and Owner redesign and test
+10.12.2014 Kingdom and Owner redesign and test
 
-01/19/2015 Individual NPC lifecycle and work cycle
+21.12.2014 Knowledgetree and achievements
 
-02/23/2015 Individual Unit and Raider Regiment
+01.19.2015 Individual NPC lifecycle and work cycle
+
+02.23.2015 Individual Unit and Raider Regiment
 
