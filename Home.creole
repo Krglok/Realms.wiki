@@ -64,9 +64,6 @@ For settlement books use the book list of a bibliothek building .
    
 * /realms PRICELIST {page}, show the pricelist  All items are listed in the central pricelist. The list has many pages. 
  
-* /realms MAP [page]  ,  Init the dynmap label for realms .  Settlements, Lehen  
-  
- 
 * /realms PRODUCTION {BUILDINGTYPE} , Show production details of BuildingType. If no BuildingType a List of Buildings shown.
 
 * /realms RECIPES [group {page}, Show the list of recipes for WORKSHOP 
