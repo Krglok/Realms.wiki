@@ -23,6 +23,10 @@ Each command has several `subcommands` and `parameters`
 
 Some objects can have a name, like settlement, regiment, lehen, kingdom. this name _must_ be **_unique_**, because Herostronghold store superregions by name !
 
+The second is playerinteraction. Yes, there are many commands , but i also strive to use interaction for managing the objects.
+
+
+
 More information found  separated in section:
 * [Player Interaction]
 * [Player commands]
