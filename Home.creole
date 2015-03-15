@@ -33,13 +33,13 @@ Based on experience with HeroStronghold.
 
 === Commands ===
 There are help available ingame :
-/**realms** HELP [page] {WORD} 
-/**settle **HELP [page] {WORD} 
-/**colonist **HELP [page] {WORD} 
-/**regiment **HELP [page] {WORD} 
-/**feudal **HELP [page] {WORD} 
-/**kingdom **HELP [page] {WORD} 
-/**owner **HELP [page] {WORD} 
+*/**realms** HELP [page] {WORD} 
+*/**settle **HELP [page] {WORD} 
+*/**colonist **HELP [page] {WORD} 
+*/**regiment **HELP [page] {WORD} 
+*/**feudal **HELP [page] {WORD} 
+*/**kingdom **HELP [page] {WORD} 
+*/**owner **HELP [page] {WORD} 
 
 see  [[Commands| Commands]]  for detail information of players
 see  [[AdminCommands| Admin commands]] for detailed information for admins or op
