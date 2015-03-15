@@ -12,7 +12,7 @@ When you sneaking while  <RightClick> , the region will be added as building to 
 
 
 ###Build with sign
-When you place a sign with [BUILD] in the first line and a legal name of a [[Buildings|buildplantype]] in the second line, you can instruct the manager to build at this position the building.
+When you place a sign with [BUILD] in the first line and a legal name of a [Buildings](https://github.com/Krglok/Realms/wiki/buildinglist) in the second line, you can instruct the manager to build at this position the building.
 
 ![Build Sign](http://dev.bukkit.org/media/images/70/606/RealmsSignBuild.png)
 
