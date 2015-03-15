@@ -1,7 +1,8 @@
 The buildings are separated in groups with common attributes. The biggest group is production (200). This buildings make the products of the settlements.
 
-notice : The recipe for creating a building and the recipe for production are in the regions of HeroStronghold defined !
-notice : in the future phases are new buildings will be defined.
+_notice : The recipe for creating a building and the recipe for production are in the regions of HeroStronghold defined !_
+
+_notice : in the future phases are new buildings will be defined._
 
 BuildPlanTypes:
 
