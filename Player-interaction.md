@@ -22,7 +22,7 @@ When you place a sign with [BUILD] in the first line and a legal name of a [[Bui
 
 **_Hint : Be careful with the position, there is no overlapping check for regions and buildings  in the Beta version !_**
 
-=== Signs with commands ===
+##Signs with commands
 There are are some commands that can be executed with sings. Mostly this are info commands for managing the settlement.
 
 The keyword shown on the first line of the sign, embedded in <[>KEYWORD<]>.
