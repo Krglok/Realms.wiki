@@ -1,4 +1,4 @@
-Plugin for managing **//Kingdoms//** and **//Settlements//**. 
+Plugin for managing **//Kingdoms//** and **//Settlements//**. {{http://dev.bukkit.org/bukkit-plugins/realms/images/7-logo/|Realms Logo}}
 
 Establish some buildings. Then create a sSettlement .  Support the settlers with money and Resources. The settlement will grow and produce their supply. The settlers will love you.  Trade with other Settlements and make some money. 
 
