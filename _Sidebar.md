@@ -4,6 +4,7 @@
  * [Phase 2](https://github.com/Krglok/Realms/wiki/phase2)
  * [Phase 3](https://github.com/Krglok/Realms/wiki/phase3)
  * [Objects](https://github.com/Krglok/Realms/wiki/objects)
+ * [History](https://github.com/Krglok/Realms/wiki/history)
 * [NPC](https://github.com/Krglok/Realms/wiki/npc)
  * [NPC lifecycle](https://github.com/Krglok/Realms/wiki/npclifecycle)
 * [Settlement](https://github.com/Krglok/Realms/wiki/settlement)
