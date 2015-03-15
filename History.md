@@ -1,5 +1,6 @@
 #History
 
+##Phase 1
 12/11/2013 Start of the project
 
 21/01/2014 plugin redesign Commands Runs Successfully completed 
@@ -14,10 +15,15 @@
 
 14/02/2014 Build plan import of TMX files
 
-01.09.2014 By the end of indirect project CraftBukkit (BukkitAPI) Protierungsüberlegungen have been made. This is a large degree of dependence Bukkit types has been found. In a trial, I have tried to eliminate this. This has worked well. But leads to extensive design changes in data handling. There is also a fatal dependence on other plugins. Then it has been found that there are still a Bukkit 1.8 version of spigot. To get ahead, I have asked the decoupling back and small redesign introduced measures to make an update to 1.8 and to take the next step Kingdom Owner and Lehen.
+##Phase 2
+
+01.09.2014 By the end of indirect project CraftBukkit (BukkitAPI) Protierungsüberlegungen have been made. This is a large degree of dependence Bukkit types has been found. In a trial, I have tried to eliminate this. This has worked well. But leads to extensive design changes in data handling. There is also a fatal dependence on other plugins. Then it has been found that there are still a Bukkit 1.8 version of spigot. 
+
+15.10.2014 To get ahead, I have asked the decoupling back and small redesign introduced measures to make an update to 1.8 and to take the next step Kingdom Owner and Lehen.
 
 10/12/2014 Kingdom and Owner redesign and test
 
 01/19/2015 Individual NPC lifecycle and work cycle
 
 02/23/2015 Individual Unit and Raider Regiment
+
