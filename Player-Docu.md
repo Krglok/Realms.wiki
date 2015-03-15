@@ -34,4 +34,4 @@ More information found  separated in section:
 * [[http://dev.bukkit.org/bukkit-plugins/realms/pages/player/beginner-instruction/|Beginner instruction]]
 * [[http://dev.bukkit.org/bukkit-plugins/realms/pages/player/help/|Help]]
 
-For concept description read the [[concept|concept]] descrition for the admin
+For concept description [read](https://github.com/Krglok/Realms/wiki/settlement) the descrition for the player and admin
