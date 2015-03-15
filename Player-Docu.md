@@ -21,7 +21,7 @@ Each command has several `subcommands` and `parameters`
 * `double` are numbers with <.> separator
 * `Type` are UPPERCASE text. (SettleType, BuildingType  etc.)
 
-Some objects can have a name, like settlement, regiment, lehen, kingdom. this name mus be **_unique_**, because Herostronghold store superregions by name !
+Some objects can have a name, like settlement, regiment, lehen, kingdom. this name _must_ be **_unique_**, because Herostronghold store superregions by name !
 
 More information found  separated in section:
 * [Player Interaction]
