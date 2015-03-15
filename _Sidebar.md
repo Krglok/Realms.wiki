@@ -8,6 +8,6 @@
  * [NPC lifecycle](https://github.com/Krglok/Realms/wiki/npclifecycle)
 * [Settlement](https://github.com/Krglok/Realms/wiki/settlement)
  * [Concept of settlement](https://github.com/Krglok/Realms/wiki/concept of settlement)
- * [Build asettlement](https://github.com/Krglok/Realms/wiki/build a settlement)
+ * [Build a settlement](https://github.com/Krglok/Realms/wiki/build a settlement)
 * Appendix
  * [Player commands](https://github.com/Krglok/Realms/wiki/commands)
