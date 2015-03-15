@@ -16,5 +16,5 @@ The homeless are to receive a forcing function and an expansion function and dep
 
 The homeless should be able to be picked up by raiders.
 
-The Raiders are above a certain size up their own settlements and dissolve.
+The Raiders are above a certain size tthen create their own settlements and dissolve.
 
