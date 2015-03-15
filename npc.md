@@ -1,0 +1,21 @@
+#NPC
+
+The NPC have certain properties that they need for their lives in realms. An NPC is an entity, even if it is not visible.
+The NPC will only be visible if a player is nearby. Only then will their actions and activities in the Minecraft world are running. This sometimes means that the NPC indeed do something, but are not visible. Then I have only a limited impact and I think I do not want to change the server is not overloaded.
+
+There are different type of NPC that in certain areas of life and act. Sometimes the NPC move from one area to another.
+* Settlers, this is the default NPC. He lives in settlements and follows its lifecycle {linkID = 2010}.
+* Manager, a special settlers, which controls the development and managed. There are several types of managers.
+* Homeless, a special settlers who became a beggar, has left the village and lives in an independent group or Horde.
+* Noble, a noble NPC. He is the owner of a fief and follows a self Lifcycle
+* Unit, a military NPC. He has a combat equipment and has its own lifecycle
+
+This roughly corresponds to a system of estates. The NPC will be moved by the plugin on certain occasions from one type to the next.
+* A settler is a soldier
+* A settler is hungry and is a beggar
+* A beggar is starving, becomes the homeless and leaves the settlement
+* The fief of the soldiers is resolved, the soldier will return to the settlers and goes to his family
+* The soldier gets no reward and leaves the fief and the Raider
+* The regiment of soldiers is resolved, the soldier is to settlers
+* The soldier gets no reward and leaves the regiment and becomes the Raider
+* The soldier is starving and leaves the regiment
