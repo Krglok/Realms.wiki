@@ -2,7 +2,7 @@
 
 Plugin for managing **//Kingdoms//** and **//Settlements//**. 
 
-Establish some buildings. Then create a sSettlement .  Support the settlers with money and Resources. The settlement will grow and produce their supply. The settlers will love you.  Trade with other Settlements and make some money. 
+Establish some buildings. Then create a settlement .  Support the settlers with money and Resources. The settlement will grow and produce their supply. The settlers will love you, gain the reputation.  Trade with other settlements and make some money. 
 
 Build up some military units to defend the sttlement against the raiders. Create more settlements and be a noble. Rank up and be the king of a realm. 
 
