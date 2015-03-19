@@ -1,13 +1,13 @@
 Building HOME
 This is one of the basic buildings in realms plugin. 
 
-purpose: Hold Settlers
+_purpose:_ Hold Settlers
 
-Dependency: Each famaly use one home. New familys are only foundet, if there are free home in the settlement.
+_dependency:_ Each famaly use one home. New familys are only foundet, if there are free home in the settlement.
 
-description: Hold settler. A basic residential building.
+_description:_ Hold settler. A basic residential building.
 
-Configuration:
+_configuration:_
 * radius: 4
 * requirements:
  * WOODEN_DOOR.1
