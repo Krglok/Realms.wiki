@@ -4,12 +4,14 @@ There are several parts of the configuration:
 * **friendly-classes:** [] , not used in realms
 * **enemy-classes:** [] , not used in realms 
 * **effects:** , list of effectname for area protection. Dont change this list until you understand the effect.
-* **radius:** , define the building area with a formula. the area is CUBE. All axis of have the same length. In the center must be a 
+* **radius:** , define the building area with a formula. the area is CUBE. All axis of have the same length. In the center must be a AIR block. The edge formula is :+1: 
 
+edge = (radius * 2) -1  
 
+_example:_ radius = 4 , edge = 7  _(4 * 2) -1_
 
 * **requirements** [] , list of items or block that required for create. The items or blocks must elsewhere in the building  area present. Only the number will check, not the position.
-* **reagents** [] , list of items or block that required for create. The items or blocks that must give to the center chest for proper function of the building. Like protection and production.
+* **reagents** [] , list of items or block that required _after_ create. The items or blocks must give to the center chest for proper function of the building. Like protection and production. The center chest will automaticly generated.
 * **upkeep:** [] , list of items or block that required for upkeep. This is the consume list.
 * **upkeep-chance:** , a double value, for upkeep cycle time. dont change if you not understand the value !
 * **output:** [] , list of items or block that generated on upkeep. This is the production list.
