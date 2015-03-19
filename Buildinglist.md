@@ -4,15 +4,16 @@ _notice : The recipe for creating a building and the recipe for production are i
 
 _notice : in the future phases are new buildings will be defined._
 
+*) only automatic use  by the buildmanager
 BuildPlanTypes:
 
 Administration
 * COLONY (1),* 
-* PILLAR (2),
-* WALL (3),
-* LANE (4),
-* ROAD (5),
-* STEEPLE (6),
+* PILLAR (2), *
+* WALL (3), *
+* LANE (4), *
+* ROAD (5), *
+* STEEPLE (6), *
 * HALL (11),
 * WAREHOUSE (12),
 * GATE(60),
