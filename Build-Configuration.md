@@ -6,7 +6,7 @@ There are several parts of the configuration:
 * **effects:** , list of effectname for area protection. Dont change this list until you understand the effect.
 * **radius:** , define the building area with a formula. the area is CUBE. All axis of have the same length. In the center must be a AIR block. The edge formula is :+1: 
 
-edge = (radius * 2) -1  
+edge_of_the_cube  = (radius * 2) -1  
 
 _example:_ radius = 4 , edge = 7  _(4 * 2) -1_
 
