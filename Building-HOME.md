@@ -2,6 +2,7 @@ Building HOME
 This is one of the basic buildings in realms plugin. 
 
 purpose: Hold Settlers
+Dependency: Each famaly use one home. New familys are only foundet, if there are free home in the settlement.
 description: Hold settler. A basic residential building.
 
 Configuration:
