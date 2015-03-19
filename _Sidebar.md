@@ -16,5 +16,5 @@
  * [Admin commands](https://github.com/Krglok/Realms/wiki/Admin commands)
  * [Pricelist](https://github.com/Krglok/Realms/wiki/pricelist)
  * [Buildinglist](https://github.com/Krglok/Realms/wiki/buildinglist)
-  * [Building config](https://github.com/Krglok/Realms/wiki/building configuration)
-  * [Building HOME](https://github.com/Krglok/Realms/wiki/building home)
+   * [Building config](https://github.com/Krglok/Realms/wiki/building configuration)
+   * [Building HOME](https://github.com/Krglok/Realms/wiki/building home)
