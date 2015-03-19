@@ -1,4 +1,4 @@
-Building HOME
+## Building HOME
 This is one of the basic buildings in realms plugin. 
 
 _purpose:_ Hold Settlers
