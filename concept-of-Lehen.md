@@ -30,3 +30,6 @@ A player can be the owner of different Lehen and ranks , but only in the same ki
       * Lehen_1 (rank:KNIGHT) (owner:name4)
     * Lehen_2 (rank:EARL) (owner:name1)  this is the owner of Lehen_3
   * Lehen_3 (rank:LORD) (name2)
+
+
+**IMPORTANT :** When a player died, he lost his noble rank and all ownership of settlement, lehen etc. The  the settlements lost the reputation of the player. But the plugin offers a little trick to minize the lost. When a player own a building in a settlement, his membership is not lost. Also when the player has mary a npc noble the npc did not lost his/her memery or social relation. (At the moment this is not implemented and marked for the phase3 of development)
