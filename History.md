@@ -19,6 +19,8 @@
 
 09.06.2014 Regiment, raid and battle
 
+21.12.2014 individual NPC spawn in the settlements
+
 ##Phase 2
 
 01.09.2014 By the end of indirect project CraftBukkit (BukkitAPI) Protierungsüberlegungen have been made. This is a large degree of dependence Bukkit types has been found. In a trial, I have tried to eliminate this. This has worked well. But leads to extensive design changes in data handling. There is also a fatal dependence on other plugins. Then it has been found that there are still a Bukkit 1.8 version of spigot. 
