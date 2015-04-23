@@ -6,8 +6,8 @@ Normally the king give the title and land to the people. Then they are noble.
 In the plugin is a little difference any player can build any settlementtype and found a his own Lehen, except the king lehen (Lehen_4). Also the player can not build a kingdom of his own. This must do the Admin or OP.
 Alright this was a little bit historical and conceptional overview. Now the game related information.
 
-The owner of a Lehen is a noble. 
-The Lehen can not produce on his own any resources or material. Therefor they need one or more subordinate settlements. The owner of the must not be the owner of the settlements, but its better for managing the production and recruting rookies for your military units when u are the owner of the settlements.
+The owner of a Lehen is a noble. <br>
+The Lehen can not produce on his own any resources or material. Therefor they need one or more subordinate settlements. The owner of the must not be the owner of the settlements, but its better for managing the production and recruting rookies for your military units when u are the owner of the settlements.<br>
 
 You build up your new own Lehen in the kingdom 0. (see Kingdom 0 for explation)
 
