@@ -21,8 +21,10 @@ You build up your new own Lehen in the kingdom 0. (see Kingdom 0 for explation)
 * The abilty can be learned from a techbook. This is a entry point for roleplaying are treasure hunting to find a techbook with lehen ability. The techbookk are items and can be given in a teasure chest or as a questresult to the player.
 * Or in the normal way a king give you a noble rank.
 
-In a kingdom the Lehen builds a hierarchical treestructure. Every liege (lehnsmann) has a lord. His loyalty goes direct to the lord and the king of the kingdom.
-* Lehen_4 (rank:KING)
+In a kingdom the Lehen builds a hierarchical treestructure. Every liege (lehnsmann) has a lord. His loyalty goes direct to the lord and the king of the kingdom.<br>
+A player can be the owner of different Lehen and ranks , but only in the same kingdom.
+
+* Lehen_4 (rank:KING) (owner:glorious king)
   * Lehen_3 (rank:LORD) (owner:name1)
     * Lehen_2 (rank:EARL) (owner:name3)
       * Lehen_1 (rank:KNIGHT) (owner:name4)
