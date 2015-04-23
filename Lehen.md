@@ -1,5 +1,9 @@
-The owner of a Lehen is a noble. 
-The Lehen can not produce on his own any resources or material. Therefor they need one or more subordinate settlements. The owner of the must not be the owner of the settlements, but its better for managing the production and recruting rookies for your military units when u are the owner of the settlements. The settlements give you tax and you buy your needed resources from them. The settlemnets can not reject your buyorders. The Lehen can build any military buildings. The Lehen can train military units. The Lehen can create regiments. The number of regiments based on your noble rank.
+The owner of a Lehen is a noble. <br>
+The Lehen can not produce on his own any resources or material. Therefor they need one or more subordinate settlements. The owner of the must not be the owner of the settlements, but its better for managing the production and recruting rookies for your military units when u are the owner of the settlements. <br>
+The settlements give you tax and you buy your needed resources from them. The settlemnets can not reject your buyorders. <br>
+The Lehen can build any military buildings. <br>
+The Lehen can train military units. <br>
+The Lehen can create regiments. The number of regiments based on your noble rank.
 
 Noble rank andLehen
 *   Commoner / no lehen
