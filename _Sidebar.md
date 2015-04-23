@@ -11,6 +11,7 @@
 * [Settlement](https://github.com/Krglok/Realms/wiki/settlement)
  * [Concept of settlement](https://github.com/Krglok/Realms/wiki/concept of settlement)
  * [Build a settlement](https://github.com/Krglok/Realms/wiki/build a settlement)
+ * [Hamlet Blueprint] (https://github.com/Krglok/Realms/wiki/Hamlet-Blueprint)
 * [Lehen] (https://github.com/Krglok/Realms/wiki/Lehen)
  * [Concept Lehen] (https://github.com/Krglok/Realms/wiki/concept-of-Lehen)
 * [Player Docu] (https://github.com/Krglok/Realms/wiki/Player-Docu)
