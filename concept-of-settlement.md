@@ -2,7 +2,7 @@ Concept of settlements
 
 
 A settlement can be built in different ways:
-The colonist, builds a complete settlement. The colonist can only erstelllt by the Admin. Nromalerweise an NPC activity.
+The colonist, builds a complete settlement. The colonist can only created by the Admin. Normally a colonist is an NPC activity.
 The player builds the minimum necessary for building a settlement and founding a settlement.
 
 In both cases automatically settlers are recruited and settled in the houses. There are 5 managers who live in the HALL and work.
