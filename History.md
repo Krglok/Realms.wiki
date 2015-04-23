@@ -19,7 +19,6 @@
 
 09.06.2014 Regiment, raid and battle
 
-21.12.2014 individual NPC spawn in the settlements
 
 ##Phase 2
 
