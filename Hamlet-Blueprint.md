@@ -19,3 +19,5 @@ The requirements are the minimum of buildings that must be build up to found a H
 **Be warned!** A minimum Hamlet can not support all npc that are spawn on creation. After a short period some npc will be starved and die.
 
 To bring the settlement to grow up and prosper you must build additional buildings to give any npc a workplace !
+
+**Hint** Dont build on the crossway of the settlement. The npc will need this free ways for pathfinding on the to the workplace and back. Also the Militia and Archers need this ways to find their watchguard places.
