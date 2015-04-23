@@ -20,4 +20,4 @@ The requirements are the minimum of buildings that must be build up to found a H
 
 To bring the settlement to grow up and prosper you must build additional buildings to give any npc a workplace !
 
-**Hint** Dont build on the crossway of the settlement. The npc will need this free ways for pathfinding on the to the workplace and back. Also the Militia and Archers need this ways to find their watchguard places.
+**Hint** Dont build on the crossway of the settlement. The npc will need this free ways for pathfinding on their walk to the workplace and back. Also the Militia and Archers need this ways to find their watchguard places.
