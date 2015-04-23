@@ -10,6 +10,7 @@
 * [Settlement](https://github.com/Krglok/Realms/wiki/settlement)
  * [Concept of settlement](https://github.com/Krglok/Realms/wiki/concept of settlement)
  * [Build a settlement](https://github.com/Krglok/Realms/wiki/build a settlement)
+* [Lehen]
 * [Player Docu] (https://github.com/Krglok/Realms/wiki/Player-Docu)
 * Appendix
  * [Player commands](https://github.com/Krglok/Realms/wiki/commands)
