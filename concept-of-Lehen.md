@@ -8,24 +8,16 @@ Alright this was a little bit historical and conceptional overview. Now the game
 
 The owner of a Lehen is a noble. 
 The Lehen can not produce on his own any resources or material. Therefor they need one or more subordinate settlements. The owner of the must not be the owner of the settlements, but its better for managing the production and recruting rookies for your military units when u are the owner of the settlements.
-The settlements give you tax and you buy your needed resources from them. The settlemnets can not reject your buyorders.
-The Lehen can build any military buildings. 
-The Lehen can train military units.
-The Lehen can create regiments. The number of regiments based on your noble rank.
 
-Noble rank  andLehen 
-* Commoner  / no lehen
-* Knight  / Lehen_1
-* Eral  / Lehen_2
-* Lord  / Lehen_3
-* King  / Lehen_4
+You build up your new own Lehen in the kingdom 0. (see Kingdom 0 for explation)
 
-There is only one king in every kingdom !
-
-The Lehen has is own basic buildings 
-* Lehen_1  / KEEP  (based on the european midival norman)
-* Lehen_2  / CASTLE 
-* Lehen_3  / STRONGHOLD  (means a big castle)
-* Lehen_4  / PALACE  (means a kings home)
-
+* You should own one or better more settlements in the neighbourhood. 
+* firts you must build a KEEP building. This must not be stay in the middle of the new Lehen, but elsewhere in later Lehen area. Look in the info commands for the area sizes.
+* The Keep is empty. The noblle NPC spawn , when you found the Lehen.
+* For founding the Lehen you must go to the center of new area. 
+* The new Lehen area dont overlay other Lehen of the same or higher rank (noble rank)
+* You need the Ability for the Lehen rank or the Techlevel for the lehen rank.
+* The Abilty can give by the admin/op
+* The abilty can be learned from a techbook. This is a entry point for roleplaying are treasure hunting to find a techbook with lehen ability. The techbookk are items and can be given in a teasure chest or as a questresult to the player.
+* Or in the normal way a king give you a noble rank.
 
