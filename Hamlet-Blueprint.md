@@ -6,6 +6,7 @@ The free possible areas for additional buildings are also printed.
 Hamlet data:
 * Radius = 40  
 * Area = 70 x 79 blocks
+
 Required Buildings:
 * HALL  1x
 * HOME  4x
