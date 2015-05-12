@@ -1,6 +1,6 @@
 WHEAT is a Basic Building.  
 
-_purpose: _ This building produce wheat items. The basic food for settlers.
+_purpose:_ This building produce wheat items. The basic food for settlers.
 
 _dependencies:_ The food production is nedd for the settlers. 1 wheat per day per settler needed.
 
