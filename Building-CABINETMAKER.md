@@ -5,6 +5,7 @@ _purpose:_ produce equipment for buildings and produce many different blocks.
 _dependencies:_ For most better buildings you not equipment like DOOR, CHEST, etc. the CABINETMAKER produce this equipment and needs for this 5 settlers and many different materials.
 
 _description:_ produce equipment for houses like door, bed, workbench, furnace, chest, wallsign
+
 _configuration:_
 * radius: 4
 * requirements:
