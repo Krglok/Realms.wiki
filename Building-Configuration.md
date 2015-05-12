@@ -22,3 +22,5 @@ _example:_ radius = 4 , edge = 7  _(4 * 2) -1_
 * **group:** , a HeroStronghold internal group identifier. Not used in realms
 * **biome:** [] , a list of biomenames in that the building can created. If the list is not empty only in this biomes can be created.
 * **description:**  hmmm... what can this mean ?
+
+**_remark:_** Because there is an error in Herostronghold, every building need a free block around the defined building area. so a R4 = 7x7 needs area of 9x9 to build without overlapping with nearby buildings.
