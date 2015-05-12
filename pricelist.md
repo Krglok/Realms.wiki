@@ -6,7 +6,7 @@ The list shall contain all items that can be produced or consumed within the plu
 
 Example: GOLD_NUGGETS , can not be produced , but only be bought or found. Alternatively, the Owner ( player ) can give them to the settlement by donation or buying.The price must be set manually.
 
-The admin use /realms price to calculate a price. When there is no price set by this command the plugin search for a recioe in minecraft and calculation a price based on on the recipe. This is only helpful when the component have a price  above 0.0. In some cases the recipeprice is wrong, when there are variants in a recipe. Then you must manually calculate.
+The admin use **/realms price** to calculate a price. When there is no price set by this command the plugin search for a recipe in minecraft and calculation a price based on on the recipe. This is only helpful when all rerquired component have a price  above 0.0. In some cases the recipeprice is wrong, when there are variants in a recipe. Then you must manually calculate.
 
 _Hint: When price is 0.0 the settlement dont buy or sell this item._
 
