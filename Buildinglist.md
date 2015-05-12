@@ -35,7 +35,7 @@ Production
 * [PICKAXESHOP](https://github.com/Krglok/Realms/wiki/Building-PICKAXESHOP) (210),
 * [HOESHOP](https://github.com/Krglok/Realms/wiki/Building-HOESHOP) (211),
 * [KNIFESHOP](https://github.com/Krglok/Realms/wiki/Building-KNIFESHOP) (212),
-* SPADESHOP (213),
+* [SPADESHOP](https://github.com/Krglok/Realms/wiki/Building-SPADESHOP) (213),
 * [BAKERY](https://github.com/Krglok/Realms/wiki/Building-BAKERY) (216),
 * CHARBURNER (217),
 * COWSHED (218),
