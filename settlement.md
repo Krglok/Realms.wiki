@@ -8,7 +8,7 @@ The buildings are divided into different groups
 * Production
 * military production
 * Military buildings
-* Fief building
+* Lehen building
 
 Each group has specific tasks and functions. Some buildings are necessary for the survival of the settlement to ensure principle.
 * HALL, is the central administrative building with warehouse, bank, etc.
