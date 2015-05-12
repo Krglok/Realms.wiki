@@ -1,8 +1,8 @@
 WOODCUTTER is a Basic building. 
 
-_pupose:_
+_purpose:_ Produce LOG
 
-_dependencies:_
+_dependencies:_The LOG is needed as building material and as matrial for different production cycle. 1 settler is needed for production.
 
 _description:_ Produce log. This is a basic building.
 
