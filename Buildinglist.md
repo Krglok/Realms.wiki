@@ -19,7 +19,7 @@ Administration
 * GATE(60),
 
 Housing
-* HOME (100),
+* [Home](https://github.com/Krglok/Realms/wiki/building%20home) (100),
 * HOUSE (110),
 * MANSION (120),
 
