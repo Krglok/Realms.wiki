@@ -13,7 +13,7 @@ The buildings are divided into different groups
 Each group has specific tasks and functions. Some buildings are necessary for the survival of the settlement to ensure principle.
 * HALL, is the central administrative building with warehouse, bank, etc.
 * HOME is a simple House
-* Wheat, is a simple Kornfeld
+* Wheat, is a simple field for food
 
 The main task of settlements is the production of goods and settlers. It is the urban base of the entire system.
 A settlement follows a daily routine and one month expiration. Here, the game is meant time. (20 min ,. per day)
