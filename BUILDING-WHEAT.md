@@ -18,5 +18,5 @@ _configuration:_
 * output:
  * WHEAT.16
  * SOIL.1
-*money-requirement: 500.0
-*upkeep-money-output: -1.0
+* money-requirement: 500.0
+* upkeep-money-output: -1.0
