@@ -1,6 +1,6 @@
 #Settlements
 
-The settlements are the basis for all activities in the plugin. This is where the settlers and this is where things are produced by the settlers and the other NPC are consumed.
+The settlements are the basis for all activities in the plugin. This is where the settlers are and this is where things are produced by the settlers and consumed by the NPC.
 A settlement is to be understood here as a contiguous area that includes buildings that are managed together.
 The buildings are divided into different groups
 * Management
