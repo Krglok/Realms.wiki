@@ -1,0 +1,26 @@
+CARPENTER is a extended building.
+
+_purpose:_ produce WOOD and STICK
+
+_dependencies:_ WOOD is a building material and STICK are required for some production cycle. 1 Settler is needed for production.
+
+_description:_ produce wood and stick for multiple tools and blocks 
+
+_configuration:_
+* radius: 4
+* requirements:
+  * WORKBENCH.1
+  * CHEST.1
+  * WALL_SIGN.1
+  * COBBLESTONE.49
+* reagents:
+  * GOLD_NUGGET.1
+* upkeep:
+  * WHEAT.1
+  * LOG.32
+* upkeep-chance: 0.001
+* output:
+  * WOOD.30
+  * STICK.30
+* money-requirement: 500.0
+* upkeep-money-output: -5.0
