@@ -29,7 +29,7 @@ Production
 * [QUARRY](https://github.com/Krglok/Realms/wiki/Building-QUARRY) (204),
 * [SHEPHERD](https://github.com/Krglok/Realms/wiki/Building-SHEPHERD) (205),
 * [CARPENTER](https://github.com/Krglok/Realms/wiki/Building-CARPENTER) (206),
-* CABINETMAKER (207),
+* [CABINETMAKER](https://github.com/Krglok/Realms/wiki/Building-CABINETMAKER)(207),
 * [FISHERHOOD](https://github.com/Krglok/Realms/wiki/Building-FISHERHOOD) (208),
 * AXESHOP (209),
 * PICKAXESHOP (210),
