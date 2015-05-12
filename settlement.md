@@ -30,10 +30,10 @@ A settlement follows a daily routine and one month expiration. Here, the game is
 * Midnight calculation of trade routes
 
 A settlement is automatically protected against actions of a player, who is not the owner and not a resident of the settlement.
-* put no blocks
-* Remove any blocks
-* make fire
-* place no water
-* not place lava
+* cant put any blocks
+* cant remove any blocks
+* cant make fire
+* cant place water
+* cant place lava
 
 For this protection means that only the owner or occupier (Member) can rebuild and expand a settlement when it was founded.
