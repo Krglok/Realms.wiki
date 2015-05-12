@@ -14,7 +14,7 @@ Administration
 * LANE (4), *
 * ROAD (5), *
 * STEEPLE (6), *
-* HALL (11),
+* [HALL](https://github.com/Krglok/Realms/wiki/Building-HALL) (11),
 * WAREHOUSE (12),
 * GATE(60),
 
