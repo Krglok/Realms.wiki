@@ -7,7 +7,7 @@ There are different type of NPC that in certain areas of life and act. Sometimes
 * Settlers, this is the default NPC. He lives in settlements and follows its lifecycle.
 * Manager, a special settlers, which controls the development and managed. There are several types of managers.
 * Homeless, a special settlers who became a beggar, has left the village and lives in an independent group or tribe.
-* Noble, a noble NPC. He is the owner of a fief and follows a self Lifcycle
+* Noble, a noble NPC. He is the owner of a lehen and follows a individual lifecycle
 * Unit, a military NPC. He has a combat equipment and has its own lifecycle
 
 This roughly corresponds to a system of estates. The NPC will be moved by the plugin on certain occasions from one type to the next.
