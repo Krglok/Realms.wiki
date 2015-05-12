@@ -25,7 +25,7 @@ Housing
 
 Production
 * [WHEAT](https://github.com/Krglok/Realms/wiki/BUILDING-WHEAT)(202),
-* WOODCUTTER (203),
+* [WOODCUTTER](https://github.com/Krglok/Realms/wiki/Building-WOODCUTTER) (203),
 * QUARRY (204),
 * SHEPHERD (205),
 * CARPENTER (206),
