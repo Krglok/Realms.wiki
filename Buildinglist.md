@@ -36,7 +36,7 @@ Production
 * HOESHOP (211),
 * KNIFESHOP (212),
 * SPADESHOP (213),
-* BAKERY (216),
+* [BAKERY](https://github.com/Krglok/Realms/wiki/Building-BAKERY) (216),
 * CHARBURNER (217),
 * COWSHED (218),
 * CHICKENHOUSE (219),
