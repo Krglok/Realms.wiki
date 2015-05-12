@@ -14,8 +14,8 @@ This roughly corresponds to a system of estates. The NPC will be moved by the pl
 * A settler change to a soldier
 * A settler is hungry change to a beggar
 * A beggar is starving, becomes the homeless and leaves the settlement
-* The fief of the soldiers is resolved, the soldier will change return to the settlers and goes to his family
-* The soldier gets no reward and leaves the fief and change to Raider
-* The regiment of soldiers is resolved, the soldier change to settlers
-* The soldier gets no reward and leaves the regiment and change to the Raider
-* The soldier is starving and leaves the regiment and change to to the raider
+* The lehen of the soldiers is resolved, the soldier will change return to a settler and go to his family
+* The soldier gets no reward and leave the lehen and change to a raider
+* The regiment of soldiers is resolved, the soldier change to a settler
+* The soldier gets no reward and leave the regiment and change to the a raider
+* The soldier is starving and leave the regiment and change to to the raider
