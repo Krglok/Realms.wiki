@@ -29,7 +29,7 @@ A settlement follows a daily routine and one month expiration. Here, the game is
 * 22:00 Bedtime
 * Midnight calculation of trade routes
 
-A settlement is automatically protected against actions of the players are not the owner and not residents of the settlement.
+A settlement is automatically protected against actions of a player, who is not the owner and not a resident of the settlement.
 * put no blocks
 * Remove any blocks
 * make fire
