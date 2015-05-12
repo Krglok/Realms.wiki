@@ -24,7 +24,7 @@ Housing
 * MANSION (120),
 
 Production
-* WHEAT(202),
+* [WHEAT](https://github.com/Krglok/Realms/wiki/BUILDING-WHEAT)(202),
 * WOODCUTTER (203),
 * QUARRY (204),
 * SHEPHERD (205),
