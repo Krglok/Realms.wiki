@@ -32,7 +32,7 @@ Production
 * [CABINETMAKER](https://github.com/Krglok/Realms/wiki/Building-CABINETMAKER)(207),
 * [FISHERHOOD](https://github.com/Krglok/Realms/wiki/Building-FISHERHOOD) (208),
 * AXESHOP (209),
-* PICKAXESHOP (210),
+* [PICKAXESHOP](https://github.com/Krglok/Realms/wiki/Building-PICKAXESHOP) (210),
 * HOESHOP (211),
 * KNIFESHOP (212),
 * SPADESHOP (213),
