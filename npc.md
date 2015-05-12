@@ -6,7 +6,7 @@ The NPC will only be visible if a player is nearby. Only then will their actions
 There are different type of NPC that in certain areas of life and act. Sometimes the NPC move from one area to another.
 * Settlers, this is the default NPC. He lives in settlements and follows its lifecycle.
 * Manager, a special settlers, which controls the development and managed. There are several types of managers.
-* Homeless, a special settlers who became a beggar, has left the village and lives in an independent group or Horde.
+* Homeless, a special settlers who became a beggar, has left the village and lives in an independent group or tribe.
 * Noble, a noble NPC. He is the owner of a fief and follows a self Lifcycle
 * Unit, a military NPC. He has a combat equipment and has its own lifecycle
 
