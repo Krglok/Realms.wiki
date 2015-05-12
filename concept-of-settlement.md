@@ -11,7 +11,7 @@ The settlements are divided into the following sizes:
 * HAMLET, the smallest settlement with a radius of 40 blocks. Is built by a colonist or can be relatively easily by a player built.
 * TOWN, a small settlement with a radius of 70 blocks. Needs specific building and requires a higher TechLevel by the player
 * CITY, a typical town with a radius of 100 blocks.
-* METROPOLIS, dre largest settlement type with a radius of 200 blocks. This is very expensive and complex.
+* METROPOLIS, the largest settlement type with a radius of 200 blocks. This is very expensive and complex.
 
 
 To establish minimal expansion of a settlement (HAMLET):
