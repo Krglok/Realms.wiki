@@ -52,22 +52,22 @@ Read the hint text in chat after you create the building. You must put the requi
 
 _Hint:_ When the reagents inside the chest and the chest is closed, the protection is activ ! If you take the reagents out of the chest the protection is down, but the building will not destroyed automatically!
 
-Congratulation. Now you have build your first building on the way to fopunding a settlement. You earned  a achivement from realms. Look into chat. or use 
+_**Congratulation.**_ Now you have create your first building on the way to founding a settlement. You earned  a achivement from realms. Look into chat or use 
 
 /owner info {page}
 
 There is no limit in the number of buildings you are the owner of. You can build it anywhere in not protected areas. 
 
-Its more effective to build them together in a small area, to count hem to your first settlement.
+Its more effective to build them together in a small area, to count them to your first settlement.
 
 What do you learned in this lesson:
-* Tech level importend for building permissions
+* Tech level is importend for building permissions
 * achivements earned due to create buildings
 * check your Techlevel with /owner info
 * read the blueprint of a building with /realms building <BUILDINGNAME>
 * the meaning of radius
 * the meaning of area as cube
-* the edge of the cube is edge = (radius * 2) -1
+* the formula of the edge of the cube is edge = (radius * 2) -1
 * the meaning of required blocks
 * the meaning of required reagents
 * create a building with /settle build 0 <BUILDINGNAME>
