@@ -1,6 +1,8 @@
 The player start with realms, when he earnt the permission ****realms.user****
 
-Without this permission you cannot do anything with the realms commands. The permissions in the plugin are based on ownership. Only the owner or member of a settlement can break blocks are set blocks in the settlement area.
+Without this permission you cannot do anything with the realms commands. 
+
+The detailed permissions in the plugin are based on ownership. Only the owner or member of a settlement can break or set blocks in the settlement area.
 Also the most commands need to be the owner of an object (building, settlement, regiment, colonist )
 
 The consequence is to build your own structures  to be the owner.
@@ -20,4 +22,5 @@ Anytime you can check your knowledge base and techlevel wuith the command:
 
 The list of achivements print in the chat. Also the Techlevel from realms and the achievements of minecraft.
 
+How to build a building ?
 
