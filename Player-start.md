@@ -30,8 +30,24 @@ First: What are the requirements for build a HOME. Therefor you use the command
 
 /realms building HOME
 
-This show you the blueprintdata for a [[Building HOME|Building HOME]] building. _Hint:_ Building names are caSeSensitive so type then always UPPERCASE.
+This show you the blueprintdata for a [[HOME|Building HOME]] building. _Hint:_ Building names are caSeSensitive so type then always UPPERCASE.
 
+The radius = 4 , so you have a cube of 7 x 7 x 7 blocks to build your structure. _Hint:_ Remember all area in realms are cubes !
+
+You must set the required inside of this cube. the position or relations between the blocks are irrelevant. Only the count is important.
+
+When you create the building, you MUST stay in the center of the cube. In case ohf the homebuilding it is Level 3. Above your stand, at levell 4, the plugin set automatically a chest.  
+_Hint:_  Dont destroy this chest. Otherwise your building will destroyed with an explosion !
+
+Read the hint text in chat after you create the building. You must put the required reagents in the chest. _Hint:_ When the reagents iide the chest and the chest is closed, the protection is activ ! If you take the reagents out of the chest the protection is down, but the building will not destroyed automatically!
+
+Congratulation. Now you have build your first building on the way to fopunding a settlement. You earned  a achivement from realms. Look into chat. or use 
+
+/owner info {page}
+
+There is no limit of the number of buildings you are the owner of. You can build it anywhere in not protected areas. 
+
+Its mor effective to build them together in a small area. 
 
 
 
