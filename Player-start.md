@@ -30,7 +30,7 @@ First: What are the requirements for build a HOME. Therefor you use the command
 
 /realms building HOME
 
-This show you the blueprintdata for a [[Home|BuildingHome]] building. _Hint:_ Building names are caSeSensitive so type then always UPPERCASE.
+This show you the blueprintdata for a [[HOME|BuildingHOME]] building. _Hint:_ Building names are caSeSensitive so type then always UPPERCASE.
 
 
 
