@@ -9,7 +9,7 @@ _**The consequence is : **_Build your own structures to be the owner.
 
 _How to start ?_
 
-**You own the Tech 0.** This is the starting level. The player will receive it automatically when it receives access to the Realms System. It is roughly equivalent to a Stone Age technology with simple crafts and agriculture. The player is not only limited sedentary and has no subordinates or friends.
+**You own the Tech 0.** This is the starting level. The player will receive it automatically when he get access to the Realms System. It is roughly equivalent to a Stone Age technology with simple crafts and agriculture. The player is not only limited sedentary and has no subordinates or friends.
 The following buildings can be built:
 ·	HOME
 ·	WOODCUTTER
