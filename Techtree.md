@@ -2,37 +2,37 @@ Picture of the techtree for Realms
 
 ![Techtree](http://dev.bukkit.org/media/images/79/972/RealmsTechtree_091a.png)
 
-Tech_0
+Tech_0# 
 This is the starting level. The player will receive it automatically when it receives access to the Realms System. It is roughly equivalent to a Stone Age technology with simple crafts and agriculture. The player is not only limited sedentary and has no subordinates or friends.
 The following buildings can be built:
-·	HOME
-·	WOODCUTTER
-·	QUARRY
-·	WHEAT
-·	SHEPHERD
+* HOME
+* WOODCUTTER
+* QUARRY
+* WHEAT
+* SHEPHERD
 
 
-Tech_1
+# Tech_1
 The first stage of the art. The player has learned to build the Basic building for a settlement and can now build the main house and a settlement (HAMLET) reasons.
 The player is now settled.
 In this settlement automatically come settlers who lived in ahben around in caves or were on the move.
 The following buildings can now be built:
-·	HALL
-·	CARPENTER
+* HALL
+* CARPENTER
 
 
-Tech_2
+# Tech_2
 The second stage lays the foundation for the systematic expansion of the settlement. In addition to raw materials and equipment needed for an expanded production, better nutrition.
-·	CABINETMAKER
-·	BAKERY
+* CABINETMAKER
+* BAKERY
 
 
-Tech_3
+# Tech_3
 In previous Techlevel the foundations for better tools were laid. Now the building can for the shops to be built.·	AXESHOP
-·	PICKAXESHOP
-·	KNIFESHOP
-·	SPADESHOP
-·	HOESHOP
+* PICKAXESHOP
+* KNIFESHOP
+* SPADESHOP
+* HOESHOP
 
 These tools are the next level of production required.
 
