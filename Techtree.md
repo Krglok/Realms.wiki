@@ -68,7 +68,8 @@ Note: It must be a few mines so that the economy can ever grow appreciably.
 
 
 Tech_6##
-This Techlevel consists essentially of military technology. There are more and more equipment units.·	* WEAPONSMITH
+This Techlevel consists essentially of military technology. There are more and more equipment units.·	
+* WEAPONSMITH
 * ARMOURER
 * BARRACK
 * CASERN
