@@ -46,7 +46,7 @@ _Hint:_  Dont destroy this chest. Otherwise your building will destroyed with an
 
 _Hint:_  the parameter 0 mean the settlement ID. Until you are not in the area of a settlement this number must be 0 mean no settlement. When you build in the area of a settlement you must be the owner and you must set the settlement ID as parameter.
 
-You can find the settlementnumber with: /settle list {page}
+You can find the settlement ID with: /settle list {page}
 
 Read the hint text in chat after you create the building. You must put the required reagents in the chest. 
 
