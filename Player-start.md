@@ -37,17 +37,28 @@ The radius = 4 , so you have a cube of 7 x 7 x 7 blocks to build your structure.
 You must set the required inside of this cube. the position or relations between the blocks are irrelevant. Only the count is important.
 
 When you create the building, you MUST stay in the center of the cube. In case ohf the homebuilding it is Level 3. Above your stand, at levell 4, the plugin set automatically a chest.  
+
+Use the command 
+
+/settle build 0 HOME , to create the building HOME.
+
 _Hint:_  Dont destroy this chest. Otherwise your building will destroyed with an explosion !
 
-Read the hint text in chat after you create the building. You must put the required reagents in the chest. _Hint:_ When the reagents iide the chest and the chest is closed, the protection is activ ! If you take the reagents out of the chest the protection is down, but the building will not destroyed automatically!
+Read the hint text in chat after you create the building. You must put the required reagents in the chest. 
+
+_Hint:_ When the reagents inside the chest and the chest is closed, the protection is activ ! If you take the reagents out of the chest the protection is down, but the building will not destroyed automatically!
 
 Congratulation. Now you have build your first building on the way to fopunding a settlement. You earned  a achivement from realms. Look into chat. or use 
 
 /owner info {page}
 
-There is no limit of the number of buildings you are the owner of. You can build it anywhere in not protected areas. 
+There is no limit in the number of buildings you are the owner of. You can build it anywhere in not protected areas. 
 
-Its mor effective to build them together in a small area. 
+Its more effective to build them together in a small area, to count hem to your first settlement.
+
+What do you learned in this lesson:
+* Tech level importend for building permissions
+* achivements earned due to create buildings
 
 
 
