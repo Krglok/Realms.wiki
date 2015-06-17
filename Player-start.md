@@ -44,6 +44,10 @@ Use the command
 
 _Hint:_  Dont destroy this chest. Otherwise your building will destroyed with an explosion !
 
+_Hint:_  the parameter 0 mean the settlement ID. Until you are not in the area of a settlement this number must be 0 mean no settlement. When you build in the area of a settlement you must be the owner and you must set the settlement ID as parameter.
+
+You can find the settlementnumber with: /settle list {page}
+
 Read the hint text in chat after you create the building. You must put the required reagents in the chest. 
 
 _Hint:_ When the reagents inside the chest and the chest is closed, the protection is activ ! If you take the reagents out of the chest the protection is down, but the building will not destroyed automatically!
@@ -67,7 +71,7 @@ What do you learned in this lesson:
 * the meaning of required blocks
 * the meaning of required reagents
 * create a building with /settle build 0 <BUILDINGNAME>
-
+* show the settlement list with /settle list
 
 
 
