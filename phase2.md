@@ -15,7 +15,7 @@ The NPC will inividualisiert and get your own Lifcycle. This function depends on
 There were fiefs introduced and the basic functions of the Kingdom administration.
 There were eigeführt NPC units that represent the military units n. This function has become necessary to give the Raiders a visual representation. At the same time lead dieUnits a military Lifcycle in the settlements.
 
-##Extended phase 2
+##Extended phase 2  _(in progress)_
 Phase 2 has been extended to Player Interaction and gameplay aspects. The player can indirectly influence the settlements.
 
 Donation so that he will donate items and blocks and gets REPUTATION
