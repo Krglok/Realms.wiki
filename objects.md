@@ -30,7 +30,7 @@ The noble ranking is :
  * Lord
  * Earl
  * Knight
- * Settler
+ * Settler, not a noble
 
 There is a special kingdom_0. This kingdom has no king and no tax. This is the realm for all settlements or players and npc who are not a member of a regular kingdom.
 
