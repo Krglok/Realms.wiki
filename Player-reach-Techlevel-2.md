@@ -21,6 +21,23 @@ When you build the HALL and the other required buildings , you can found a HAMLE
 
 Remember you are now the owner of the settlement. Only YOU can break and set blocks inside the settlement borders. You have acces to every building , except the HOME. You are not automatically the owner of the home buildings. When you create the you are the owner and this will not change until anyone else acquire  the building.
 
-_Hint :_ Other players can also create buildings inside the settlement area , until the settlement is foundet. The other players stiil be the owners of their created buildings. Also in the new settlement. You have no acces to this buildings !
+_Hint :_ Other players can also create buildings inside the settlement area , until the settlement is foundet. The other players still be the owners of their created buildings. Also in the new settlement. You have no acces to this buildings !
 
+When you want to control and managing your settlement you need many information about the different aspects of the settlement. Therefor you can install sign in the HALL.
+
+* sign [INFO] , show the global informations and can be used by anyone.
+* sign [BUILDINGS] , show the list of created or installed buildings in the settlement.
+* sign [WAREHOUSE] , show the inventory of the settlement, sorted by blockname
+* sign [TRADER] , show the activitys of trader npc , with buy, sell and transport
+* sign [MARKET] , show the global offer for blocks, the trader buy from this list
+* sign [PRODUCTION] , show the produce blocks of the items , last cycle, month cycle and storage
+
+For player trading you can set the shop signs
+* sign [BUY] , for buy from other players
+* sign [SELL] , for sell raw materials to other players
+* sign [SELL] Material , for sell not raw materials to other players
+
+For interaction of the settlement with players , include your self
+* sign [DONATE] , open a shop. All items you place in the shop will donate to the settlement and give you reputation
+* sign [REPUTATION], show the details of reputation of the player to this settlement. _Hint:_ Every settlement has a individual reputation memory.
 
