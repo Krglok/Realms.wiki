@@ -26,11 +26,11 @@ Design objects and requirements
 Kingdom based on the feudalsystem. A kingdom can only founding by the admin. A noble rank is given by the king or admin. A lehen is given by a the king or admin. A king take tax from his liege and settlements.
 
 The noble ranking is :
-1. * King
-1. * Lord
-1. * Earl
-1. * Knight
-1. * Settler
+ * King
+ * Lord
+ * Earl
+ * Knight
+ * Settler
 
 There is a special kingdom_0. This kingdom has no king and no tax. This is the realm for all settlements or players and npc who are not a member of a regular kingdom.
 
