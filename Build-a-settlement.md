@@ -1,4 +1,4 @@
-#Build settlements
+#Build a settlements
 
 The planning of the settlement is an important aspect in the construction of the settlement. There are some constraints to attend a smooth settlement guarantee.
 
