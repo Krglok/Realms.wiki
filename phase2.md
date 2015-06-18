@@ -1,4 +1,4 @@
-Phase 2
+Phase 2 _(finished)_
 
 The Settlements and the building millitärischen produce and collect power (Power).
 This power is needed to herzustellen.Im Settlement Units millitärische buildings can be built.
