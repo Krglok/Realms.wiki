@@ -1,6 +1,6 @@
 * [Home](https://github.com/Krglok/Realms/wiki)
   * [player NPC relation] (https://github.com/Krglok/Realms/wiki/Player-NPC-relation)
-* [Overview](https://github.com/Krglok/Realms/wiki/Overview)
+* [Project](https://github.com/Krglok/Realms/wiki/Overview)
  * [Phase 1](https://github.com/Krglok/Realms/wiki/phase1)
  * [Phase 2](https://github.com/Krglok/Realms/wiki/phase2)
  * [Phase 3](https://github.com/Krglok/Realms/wiki/phase3)
