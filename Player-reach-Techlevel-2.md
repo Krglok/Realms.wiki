@@ -41,3 +41,6 @@ For interaction of the settlement with players , include your self
 * sign [DONATE] , open a shop. All items you place in the shop will donate to the settlement and give you reputation
 * sign [REPUTATION], show the details of reputation of the player to this settlement. _Hint:_ Every settlement has a individual reputation memory.
 
+Interact of players with the settlement
+* sign [ACQUIRE] , When you are the owner of a HOME, you can set a sign [ACQUIRE] , to give other players the ability to buy the house for their own use. The owner get the money.
+A player who acquire a home in a settlement is automatically a member of the settlement. Each Owner or Member can break and set blocks in the area of the settlement !
