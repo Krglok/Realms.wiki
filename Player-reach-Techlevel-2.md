@@ -46,7 +46,7 @@ Interact of players with the settlement
 A player who acquire a home in a settlement is automatically a member of the settlement. Each Owner or Member can break and set blocks in the area of the settlement !
 A single player can be the member in many settlements. The buyer need a reputation above 50 for acquire a HOME in a settlement.
 
-_What are the benefit of a settlement ?_
+**_What are the benefit of a settlement ?_**
 * You save in the settlement area, no player can hurt you
 * remember mobs can do !
 * no mobs will spawn inside of the settlement area
