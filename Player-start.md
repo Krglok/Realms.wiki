@@ -5,7 +5,7 @@ Without this permission you cannot do anything with the realms commands.
 The detailed permissions in the plugin are based on ownership. Only the owner or member of a settlement can break or set blocks in the settlement area.
 Also the most commands need to be the owner of an object (building, settlement, regiment, colonist etc.)
 
-_The consequence is :_Build your own structures to be the owner.
+_The consequence is :_ Build your own structures to be the owner.
 
 _How to start ?_
 
