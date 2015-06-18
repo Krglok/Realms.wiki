@@ -25,7 +25,7 @@ When something not available when you try to create a building, the plugin show 
 
 _How you get money ?_
 
-This is a good question. I dont know how many money you  get at start on the server. And i dont know how you can make money on the server. But this is not important. The only requirement to get money with realms is , that the admin setup some (1-3 NPC settlement. 
+This is a good question. I dont know how many money you  get at start on the server. And i dont know how you can make money on the server. But this is not important. The only requirement to get money with realms is , that the admin setup some (1-3) NPC settlement. 
 
 You, the player , can trade with this settlement to get some money. At first you must know which settlements are available. Use the command :
 
