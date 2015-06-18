@@ -57,6 +57,33 @@ The most wanted items or blocks can be seen in the general info of the settlemen
 
 * use command : /settle INFO [ID] {page} , you see the infolist without press the sign. Such as you are not in the HALL building.
 
+_How i trade with the settlement ?_
+
+In the HALL are many sign to get information about the settlement. Three of them open a shop to you.
+1. Sign [SELL], meaning the settlement sell items to YOU
+2. Sign [BUY], mening the settlement buy items from YOU
+3. Sign [SELL] Material, is a special shop with material items and no raw resources
+
+_Hint: _ When there are no signs in the you cannot trade with the settlement.
+
+<RightClick> on the sign and shop is open. In case of :
+* SELL, the items for sell to you are found in the inventory. <LeftClick> on the item sell from the settlement. There is a protocol shown in the chat. _Hint:_ Dont try to drag item from or into the inventory.
+
+* BUY, the shop is empty and you <LeftClick> of a item to sell to the settlement. There is a protocol shown in the chat. _Hint:_ Only items and blocks that have a price greater 0.0 in the pricelist can be sell to the settlement. The pricelist can only be extended by the admin.
+
+The settlement trader follow the basic rules of economy
+* buy cheap
+* sell high
+
+Tips for trading: 
+* Food are always welcome in the settlement.
+* valuables are always welcome
+* look at the required item list
+
+
+
+
+
 
 
 
