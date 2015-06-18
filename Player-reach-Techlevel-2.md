@@ -54,3 +54,4 @@ _What are the benefit of a settlement ?_
 * you have acces to the warehose of the settlement and can deposit or withdraw blocks
 * the npc will work in the workplaces and produce blocks, items and money, 6 days a week
 * the basic buildings produce some extra blocks in the center chest
+* remember the npc also work , when you are not online
