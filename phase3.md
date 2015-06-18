@@ -1,4 +1,4 @@
-###Phase 3
+Phase 3
 
 The members of an empire can share resources and units. This is important insbesonderen in wars. This function is shifted in phase 3, since this requires a political system.
 
