@@ -1,4 +1,4 @@
-Phase 1
+Phase 1 _(finished)_
 
 In phase 1, the basic functions and foundations are created for the system to run.
 
