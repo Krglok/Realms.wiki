@@ -1,4 +1,4 @@
-The player reach the next [Techlevel|Techtree], when he build all required buildings for Tech 1
+The player reach the next [[Techlevel|Techtree]], when he build all required buildings for Tech 1
 
 *     HOME
 *     WOODCUTTER
@@ -6,7 +6,7 @@ The player reach the next [Techlevel|Techtree], when he build all required build
 *     WHEAT
 *     SHEPHERD
 
-You build them in the same manner as described in [player start|player start].
+You build them in the same manner as described in [[player start|player start]].
 
 When you build all required buildings, then you get 5 achievements and get techlevel 1. Look into chat or use
 
