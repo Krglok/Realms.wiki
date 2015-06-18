@@ -44,4 +44,4 @@ For interaction of the settlement with players , include your self
 Interact of players with the settlement
 * sign [ACQUIRE] , When you are the owner of a HOME, you can set a sign [ACQUIRE] , to give other players the ability to buy the house for their own use. The owner get the money.
 A player who acquire a home in a settlement is automatically a member of the settlement. Each Owner or Member can break and set blocks in the area of the settlement !
-A single üplayer can be the member in many settlements.
+A single player can be the member in many settlements. The buyer need a reputation above 50 for acquire a HOME in a settlement.
