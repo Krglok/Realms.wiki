@@ -91,9 +91,6 @@ So do it in the old well known minecraft way:
 
 **Congratulation !**  You mannaged to get enough money and goldnuggets to create the required buildings. Now you earn tech 1.  For get the next level read [[Player reach Techlevel 2|Player reach Techlevel 2]]
 
-
-
-
-
-
-
+**What do you learned in this lesson:**
+* get money in the realms 
+* do trading with settlements
