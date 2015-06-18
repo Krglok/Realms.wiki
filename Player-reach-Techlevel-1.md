@@ -94,3 +94,4 @@ So do it in the old well known minecraft way:
 **What do you learned in this lesson:**
 * get money in the realms 
 * do trading with settlements
+* economy basics in realms
