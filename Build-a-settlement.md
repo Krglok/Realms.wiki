@@ -115,8 +115,8 @@ In a workshop, all objects are created, for which there is no specific building.
 e.g. FENCE,
 
 
-####Miltärbasis
-The special products include substantially the militäschen equipment such as weapons and armor.
+####Military base
+The special products include substantially the military equipment such as weapons and armor.
 
 Depending on the type of the soldiers to be formed differ the production line.
 
