@@ -52,7 +52,7 @@ Read the hint text in chat after you create the building. You must put the requi
 
 _Hint:_ When the reagents inside the chest and the chest is closed, the protection is activ ! If you take the reagents out of the chest the protection is down, but the building will not destroyed automatically!
 
-_**Congratulation.**_ Now you have create your first building on the way to founding a settlement. You earned  a achivement from realms. Look into chat or use 
+_**Congratulation.**_ Now you have create your first building on the way to founding a [[settlement|Settlement HAMLET]]. You earned  a achivement from realms. Look into chat or use 
 
 /owner info {page}
 
