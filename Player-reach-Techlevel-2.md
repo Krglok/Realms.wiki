@@ -55,3 +55,6 @@ A single player can be the member in many settlements. The buyer need a reputati
 * the npc will work in the workplaces and produce blocks, items and money, 6 days a week
 * the basic buildings produce some extra blocks in the center chest
 * remember the npc also work , when you are not online
+* the chest of in the settlement are only accessible to the owner
+* no one can break or set blocks, open doors or chest, set fire, lava or water
+* remember members of your settlement can do !
