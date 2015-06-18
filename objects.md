@@ -128,7 +128,8 @@ The battlefield has for each opponent an array of battle positions, where units 
 The achievements are given for create buildings by the player.
 The achievements are group as a Techlevel to make an advance for the player.
 An achievement give is linked to a creating or usage permission.
-
+An achievement can be earned by creation or due to user a knowledgebook.
+_Hint:_ Knowledgebooks can only be created by admins. You can find then as traesure or get from an admin.
 
 ##Techlevel
 The techlevel is the advance of player knowledge in the realms environment.
