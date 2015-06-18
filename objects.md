@@ -123,3 +123,15 @@ The battlefield has for each opponent an array of battle positions, where units 
 * Strikeback Defender > Attacker
 * count the lost
 * next round
+
+##Achivement
+The achievements are given for create buildings by the player.
+The achievements are group as a Techlevel to make an advance for the player.
+An achievement give is linked to a creating or usage permission.
+
+
+##Techlevel
+The techlevel is the advance of player knowledge in the realms environment.
+There are different levels from 0 - 7 predefined. 
+Each level is more advanced and give more power.
+
