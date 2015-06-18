@@ -45,3 +45,12 @@ Interact of players with the settlement
 * sign [ACQUIRE] , When you are the owner of a HOME, you can set a sign [ACQUIRE] , to give other players the ability to buy the house for their own use. The owner get the money.
 A player who acquire a home in a settlement is automatically a member of the settlement. Each Owner or Member can break and set blocks in the area of the settlement !
 A single player can be the member in many settlements. The buyer need a reputation above 50 for acquire a HOME in a settlement.
+
+_What are the profit of a settlement ?_
+* You save in the settlement area, no player can hurt you
+* remember mobs can do !
+* no mobs will spawn inside of the settlement area
+* you have access to the bank of the settlement and can deposit or withdraw money
+* you have acces to the warehose of the settlement and can deposit or withdraw blocks
+* the npc will work in the workplaces and produce blocks, items and money, 6 days a week
+* the basic buildings produce some extra blocks in the center chest
