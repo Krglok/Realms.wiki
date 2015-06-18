@@ -14,7 +14,7 @@ When you build all required buildings, then you get 5 achievements and get techl
 
 to see your achievements and techlevel.
 
-There are some obstacle to fullfil this task.
+There are some obstacle to fullfil this task to create the buildings
 
 1. You need money
 2. you need goldnuggets
@@ -22,6 +22,42 @@ There are some obstacle to fullfil this task.
 I think the normal building resources, like cobblestone, log, wood, doors et., should not be a problem.
 
 When something not available when you try to create a building, the plugin show some hint in the chat.
+
+_How you get money ?_
+
+This is a good question. I dont know how many money you  get at start on the server. And i dont know how you can make money on the server. But this is not important. The only requirement to get money with realms is , that the admin setup some (1-3 NPC settlement. 
+
+You, the player , can trade with this settlement to get some money. At first you must know which settlements are available. Use the command :
+
+/settle list {page} , show you the list of settlements.
+
+Now must only find out where the settlements are located. 
+
+For trading with the settlements the prices of the different resource , materials and items are importend. The prices of each tradedable block or item is stored in the pricelist. You can get this pricelist with :
+
+/realms pricelist, you get a writtebook with each block and the baseprice in one line. There are many pages, but read it. The blocks are sorted by name. The list show the symbolic names of the blocks.
+
+Generally there are different pricegroups:
+* raw material
+* material
+* build material
+* tools
+* ore 
+* food
+* weapon
+* armour
+* valuables
+
+The raw material have the lowest price , the valuables have the highest price as a simplified rule.
+
+The settlements sell the most blocks and items. But they dont buy all items. They have a own individual list of preferred items and blocks and this list is dynamically change by their needs.
+
+The most wanted items or blocks can be seen in the general info of the settlement.
+* <RightClick> on sign [INFO] in the HALL of a settlement. On the bottem is a list of required items. For this items they pay the best price and give you double reputation.
+
+* use command : /settle INFO [ID] {page} , you see the infolist without press the sign. Such as you are not in the HALL building.
+
+
 
 
 
