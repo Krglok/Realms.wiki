@@ -85,7 +85,7 @@ _How a get gold_nuggets ?_
 The answer is very simple. The settlements dont sell valuables and most settlemnts have no gold_nuggets, when they are managed by a npc.
 
 So do it in the old well known minecraft way:
-* start to pick a hole deep enough to find gold_ore, smelt it, split the gold_ingot and there are the gold_nuggets. Simple ay ?
+* start to pick a hole deep enough to find gold_ore, smelt it, split the gold_ingot and there are the gold_nuggets. Simple ay ?   :+1: 
 * the second way is a quite similar. Find on of the great cliffs in the ground and dig until you find some gold_ore.
 * or you beggar to the admin to give you a starter kit with some gold_nuggets. But i think in the most cases this will not be successfull :-1: 
 
