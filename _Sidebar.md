@@ -16,7 +16,8 @@
  * [Concept Lehen] (https://github.com/Krglok/Realms/wiki/concept-of-Lehen)
 * [Player Docu] (https://github.com/Krglok/Realms/wiki/Player-Docu)
   * [[Playerstart|Player Start]]
-  * [[Player Tech1|Player reach Techlevel 1]]
+  * [[Player Tech 1|Player reach Techlevel 1]]
+  * [[Player Tech 2|Player reach Techlevel 2]]
 * Appendix
  * [Player commands](https://github.com/Krglok/Realms/wiki/commands)
  * [Admin commands](https://github.com/Krglok/Realms/wiki/Admin commands)
