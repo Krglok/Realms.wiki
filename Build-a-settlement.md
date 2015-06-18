@@ -1,4 +1,4 @@
-#Build a settlements
+####Build a settlements
 
 The planning of the settlement is an important aspect in the construction of the settlement. There are some constraints to attend a smooth settlement guarantee.
 
@@ -27,7 +27,7 @@ Building a village is divided into several phases.
 
 In principle, you  can also build all the buildings and then build the final settlement, but then NPC not support the player.
 
-##Necessary construction of buildings
+####Necessary construction of buildings
 The building buildings is normal as all other buildings in Minecraft off too. Additionally, only the design specification (recipe) of the building must be observed.
 
 The design specification can be obtained with:
@@ -38,7 +38,7 @@ There are the requirements indicated for reasons of the building in the chat. Fu
 
 The arrangement of buildings is not relevant for establishing settlements. Also here is checked  whether the building is located somewhere within the settlement area.
 
-##Founding of settlement
+####Founding of settlement
 When all necessary buildings are built one imagines in the middle of the settlement and founded the settlement with one command. e.g. for a HAMLET
 
 _/ Settle FOUNDING [name] HAMLET_
@@ -47,7 +47,7 @@ _/ Settle FOUNDING [name] HAMLET_
 
 Should not you agree, an error message is displayed and if possible a hint how to take it off.
 
-##Expand the settlement
+####Expand the settlement
 The extend of the settlement can be made by building another building to be made. As with the required buildings. At the start of the building then only the SiedlungsID the new settlement must be used.
 
 Alternatively, you can automatically build many buildings designed by the architect of the settlement. This is one of the managers that are present in each settlement. A detaillirte description you can find at Construction Manager.
@@ -88,7 +88,7 @@ There are many houses (HOME) and wheat production needed. The wheat fields are j
 For the FARM HOUSE HOESHOP be used, in turn, need CARPENTER WOOD CUTTER and.
 It'll definitely more BAKERY used when the settlement soldier or a fief to provide.
 
-##Resource Extraction
+####Resource Extraction
 This settlement expansion is suitable for biomes{linkID=3510} where food production is weak or a certain commodity has large production factors.
 
 The biomes FOREST is suitable for timber production and Halzversorger as a food producer.
@@ -100,7 +100,7 @@ _Note: In general, settlements or buildings can be built underground._
 _Note: The Biomenamen be tested by searching for the keyword as part of a text_
 
 
-##Based products for expansion
+####Based products for expansion
 The basis for the development of products made from different raw materials. COBBLESTONE, WOOL, COAL, LOG WOOD STICK
 
 From this resources the doors, signs, beds, torches, chest, cabinets and furnace are made.
@@ -109,13 +109,13 @@ This means that the settlement must produce a wide range of raw materials.
 _see also Building rules._
 
 
-##Special products
+####Special products
 The special products are manufactured in a substantially WORKSHOP building.
 In a workshop, all objects are created, for which there is no specific building.
 e.g. FENCE,
 
 
-##Miltärbasis
+####Miltärbasis
 The special products include substantially the militäschen equipment such as weapons and armor.
 
 Depending on the type of the soldiers to be formed differ the production line.
