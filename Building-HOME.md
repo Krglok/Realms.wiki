@@ -24,4 +24,4 @@ _configuration:_
 
 Minimal requireblock!
 
-[Minimal_Home](http://dev.bukkit.org/media/images/84/44/Minimal_Home.png)
+[Minimal_Home](http://dev.bukkit.org/media/images/84/45/Minimal_Home.png)
