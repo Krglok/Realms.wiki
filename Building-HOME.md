@@ -22,6 +22,10 @@ _configuration:_
 * housing: 4
 
 
+Home cube 
+![Home cube](http://dev.bukkit.org/media/images/84/46/HomeCube.png)
+
+
 Sample configuration for minimal required blocks
 
 ![Minimal_Home](http://dev.bukkit.org/media/images/84/45/Minimal_Home.png)
