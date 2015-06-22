@@ -22,7 +22,7 @@ _configuration:_
 * housing: 4
 
 
-The cube of a HOME building
+The cube of a HOME building. Inside of this cube all required blocks must be placed.
 
 ![Home cube](http://dev.bukkit.org/media/images/84/46/HomeCube.png)
 
