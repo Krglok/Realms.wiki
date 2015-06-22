@@ -22,7 +22,8 @@ _configuration:_
 * housing: 4
 
 
-Home cube 
+The cube of a HOME building
+
 ![Home cube](http://dev.bukkit.org/media/images/84/46/HomeCube.png)
 
 
