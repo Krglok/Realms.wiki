@@ -20,3 +20,6 @@ _configuration:_
 * output: []
 * money-requirement: 1000.0
 * housing: 4
+
+
+Minimal requireblock![Minimal_Home](http://dev.bukkit.org/media/images/84/44/Minimal_Home.png)
