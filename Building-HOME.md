@@ -22,6 +22,6 @@ _configuration:_
 * housing: 4
 
 
-Minimal requireblock
+Sample configuration for minimal required blocks
 
 ![Minimal_Home](http://dev.bukkit.org/media/images/84/45/Minimal_Home.png)
