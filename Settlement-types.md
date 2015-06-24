@@ -4,7 +4,7 @@ There are several types of settlements.
 * lehen settlements are the base for the political structure and a kingdom
 * special settlements are for special tasks 
 
-The settlement types also structured in the technolocical manner, the techlevel.
+The settlement types also structured in the technological manner, the techlevel.
 The creation of a settlement is called founding in the plugin.
 You earn achievements and get building permissions. Also you get founding permissions when you reach a techlevel.
 Settlements are always superregions. <br>
