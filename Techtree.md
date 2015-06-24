@@ -2,7 +2,7 @@ Picture of the techtree for Realms
 
 ![Techtree](http://dev.bukkit.org/media/images/79/972/RealmsTechtree_091a.png)
 
-Tech_0## 
+Tech_0### 
 This is the starting level. The player will receive it automatically when it receives access to the Realms System. It is roughly equivalent to a Stone Age technology with simple crafts and agriculture. The player is not only limited sedentary and has no subordinates or friends.
 The following buildings can be built:
 * HOME
