@@ -7,7 +7,7 @@ There are several types of settlements.
 The settlement types also structured in the technolocical manner, the techlevel.
 The creation of a settlement is called founding in the plugin.
 You earn achievements and get building permissions. Also you get founding permissions when you reach a techlevel.
-Settlements are always superregions. 
+Settlements are always superregions. <br>
 They have power and need money on there internal bank account to give the protection. They can require regions (buildings) for founding. They can allow overlap with other superregions. Normally overlapping is not allowed. They have a owner and can have many members.
 
 #### Simple settlements
@@ -30,5 +30,5 @@ A urban settlement produce also npc.
   * Metropolis
 
 #### Lehen settlement
-
+The lehen settlement is a lightweigth protected area. Noone exclude the owner or the mebers of a lehen can set or break blocks. spread water or fire . or create buildings.
 
