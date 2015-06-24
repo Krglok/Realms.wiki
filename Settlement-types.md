@@ -20,7 +20,7 @@ This settlements give only procteion abilitys to your area. They are cheap and a
 The urban settlements are the base of the civilisation and hold mostly the buildings. A urban settlement start automatical a production cycle each day. They have a central warehouse and a set of immortal managers.
 They can  trade automatical with each other. The production effectiveness is based on then biome the settlement is founded in. In special the center block. 
 A urban settlement produce also npc.
-* Tech 0
+* Tech 1
   * HAMLET
 * Tech 4
   * TOWN
@@ -30,5 +30,24 @@ A urban settlement produce also npc.
   * Metropolis
 
 #### Lehen settlement
-The lehen settlement is a lightweigth protected area. Noone exclude the owner or the mebers of a lehen can set or break blocks. spread water or fire . or create buildings.
+The lehen settlement is a lightweigth protected area. No one, exclude the owner or the mebers of a lehen, can set or break blocks, spread water or fire or create buildings. But they dont give pvp protection.<br>
+A lehen has no production cycle for resources or materials. It cannot produce food.<br>
+But it can produce soldiers and regiments.
+* Tech 1
+  * Lehen_1 , requires a KEEP and noble level KNIGHT
+* Tech 4
+  * Lehen_2 , requires a CASTLE and noble level EARL
+* Tech 5
+  * Lehen_3 , requires a STRONGHOLD and noble level Lord
+* Tech 7  
+  * Lehen_4 , requires a PALACE and noble level KING
+
+Each kingdom can have only one lehen_4. Because it gives only one king.<br>
+The number of allowed regiments based on the lehen level (1-4)
+
+####  Special settlements
+The special settlements are each different.
+* colonist , build up automatical the buildings required for a HAMLET and found it. The citizen are hired and set in the houses. The managers are set into the HALL.
+* regiment , is a movable settlement for military units. It cannnot produce anything, but has a warehouse for the plundered blocks and items. Also it can transport this items to the owner settlement and can receive food and equipment by transport.
+
 
