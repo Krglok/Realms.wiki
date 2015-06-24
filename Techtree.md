@@ -12,7 +12,7 @@ The following buildings can be built:
 * SHEPHERD
 
 
-Tech_1##
+### Tech_1
 The first stage of the art. The player has learned to build the Basic building for a settlement and can now build the main house and a settlement (HAMLET) reasons.
 The player is now settled.
 In this settlement automatically come settlers who lived in ahben around in caves or were on the move.
@@ -21,13 +21,13 @@ The following buildings can now be built:
 * CARPENTER
 
 
-Tech_2##
+### Tech_2
 The second stage lays the foundation for the systematic expansion of the settlement. In addition to raw materials and equipment needed for an expanded production, better nutrition.
 * CABINETMAKER
 * BAKERY
 
 
-Tech_3##
+### Tech_3
 In previous Techlevel the foundations for better tools were laid. Now the building can for the shops to be built.·	AXESHOP
 * PICKAXESHOP
 * KNIFESHOP
@@ -36,7 +36,7 @@ In previous Techlevel the foundations for better tools were laid. Now the buildi
 
 These tools are the next level of production required.
 
-Tech_4##
+### Tech_4
 With tech level 4, the next stage of Settlements has been reached. Now villages (TOWN) can be established.
 * HOUSE 
 * WORKSHOP
@@ -53,7 +53,7 @@ With tech level 4, the next stage of Settlements has been reached. Now villages 
 
 The tech level also includes the creation of simple military units., The first stage of military technology. Thus the village is no longer defenseless the raids of bandits.
 
-Tech_5##
+### Tech_5
 This tech level allows the green thing of cities and the establishment of improved military units to defend the settlement. Likewise, the first stage of the metal processing is introduced. So far, the use of metal was not necessary.
 * TOWNHALL
 * MANSION
@@ -67,7 +67,7 @@ The administrator can set up unlimited refills for the Settlement. But this is o
 Note: It must be a few mines so that the economy can ever grow appreciably.
 
 
-Tech_6##
+### Tech_6
 This Techlevel consists essentially of military technology. There are more and more equipment units.·	
 * WEAPONSMITH
 * ARMOURER
@@ -77,7 +77,7 @@ This Techlevel consists essentially of military technology. There are more and m
 * TOWER
 
 
-Tech_7##
+### Tech_7
 This is the tip of the settlement technique. The building now available expand the military capabilities to a new dimension, regiments and colonists. It can cities (Metropol) to be built.
 * HEADQUARTER
 * GARRISON
