@@ -78,7 +78,7 @@ This Techlevel consists essentially of military technology. There are more and m
 
 
 ### Tech_7
-This is the tip of the settlement technique. The building now available expand the military capabilities to a new dimension, regiments and colonists. It can cities (Metropol) to be built.
+This is the tip of the settlement technique. The building now available expand the military capabilities to a new dimension, regiments and colonists. This techlevel can built large cities (Metropolis).
 * HEADQUARTER
 * GARRISON
 
