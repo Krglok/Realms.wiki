@@ -22,7 +22,7 @@ __**Importend is the position.**__ The builder cleanup an area of 49x49x21 block
 
 You should read the general [[settlement building|Build a settlement]] description.
 
-This process need some time, because the builder clean up the area and also cleanup every building area.
+The process to build by colonist need some time, because the builder must clean up the area and also cleanup every building area.
 When you are in hurry you can start multiple colonists. They work also when nobody observe them.
  
 When you founded the settlement , you should setup the managment signs. For this step see lesseon [[settlement managment|settlement managment]].  The settler will automatically begin to produce the goods each day. They give it to the warehouse after a working day in the evening.
