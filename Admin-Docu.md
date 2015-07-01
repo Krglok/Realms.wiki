@@ -30,6 +30,12 @@ A settlement build with a colonist is self-contained. They work and will happy.
 
 But with only one settlement, there is no trade possible so build up to 5 settlements in different biomes to get the different benefit. This will pushup the trade.
 
+When you setup multiple settlements, i always connect them by roads. This is not necessary but will help your player to find the different basic settlements. Especially when you have no dynmap.
+For this task a use the plugin LazyRoad. Its a little bit old but amazing.
+
+_Hint : _ Its also a good idea to setup a road from the spawnpoint to the  nearby settlement to help new players in orientation.
+
+_Hint : _ You can show your settlement names on a dynmap with the command /realms map. This wil redone automatical so must must repeat after each serverstart.
 
 
 
