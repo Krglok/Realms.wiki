@@ -37,6 +37,12 @@ For this task a use the plugin LazyRoad. Its a little bit old but amazing.
 
 _Hint :_  You can show your settlement names on a dynmap with the command /realms map. This wil redone automatical so must must repeat after each serverstart.
 
+**Fourth:** Extend your settlements so they can grow.
+
+A basic HAMLET is self-contained but you should expand some settlement to have needed resources or material on the global market.
+
+Therefor is the lesson [[settlement specialization|Settlement specialization]] that based on my test server. I know this do not be the ultimate truth on any server , but i want to give you some ideas for your realm server.
+
 
 
 
