@@ -16,6 +16,15 @@ The bad news is, there are _many_ commands. So the help system is your friend. T
 * /lehen help ,  show the lehenmanagment commands
 * /kingdom help ,  show the regiment managment commands
 
-The simpliest way to set up your first settlement as admin is to create a colonist, position him and command him to build a basic HAMLET. There for is the the colonist building
+The simpliest way to set up your first settlement as admin is to create a colonist, position him and command him to build a basic HAMLET. There for is the lesson [[colonist building|colonist building]]
+
+_**Importend is the position.**_ The builder cleanup an area of 49x49x21 blocks to build the necessary buildings in.
+
+__Hint:__ So you can build in underground!
+
+This process need some time, because the builder clean up the area and also cleanup every building area.
+When you are in hurry you can start multiple colonists. They work also when nobody observe them.
+ 
+
 
 
