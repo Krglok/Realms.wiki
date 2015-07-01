@@ -1,4 +1,4 @@
-The production is one of the key functions in realms.
+The production is one of the key functions in realms. This is the basic of the realms economy:
 * create blocks and items.
 * give settlers work and give them money
 * raise technologie
