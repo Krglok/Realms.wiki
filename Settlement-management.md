@@ -37,7 +37,7 @@ When the settlement ist build by a colonist, the owner is a NPC. To get access r
 * set you as the owner of the settlement  with /settle owner
 * set you as a member of the building or settlement with a StrongHold command.
 
-When you are the owner of the settlement, you have access to any building except the HOMEs.  Zhe homes are owned by a NPC or a player. For get build permission in a building, stay inside the buiding cube and use the command
+When you are the owner of the settlement, you have access to any building except the HOMEs.  The homes are owned by a NPC or a player. For get build permission in a building, stay inside the buiding cube and use the command
 
 /hs addmember <yourname>
 
