@@ -19,6 +19,7 @@
 * [[Admin Docu|Admin Docu]]
  * [[Colonist building|colonist building]]
  * [[Settlement management|settlement management]]
+ * [[Settlement specialization|settlement specialization]]
 * [Player Docu] (https://github.com/Krglok/Realms/wiki/Player-Docu)
   * [[Playerstart|Player Start]]
   * [[Player Tech 1|Player reach Techlevel 1]]
