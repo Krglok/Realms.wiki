@@ -32,3 +32,16 @@ __RightClick__ on the sign and the information are shown in the chat.
 
 [REPUTATION] , show a the reputation to the settlement and list of details in what group you get the reputation.
 
+
+When the settlement ist build by a colonist, the owner is a NPC. To get access right to the protected area you can do:
+* set you as the owner of the settlement  with /settle owner
+* set you as a member of the building or settlement with a StrongHold command.
+
+When you are the owner of the settlement, you have access to any building except the HOMEs.  Zhe homes are owned by a NPC or a player. For get build permission in a building, stay inside the buiding cube and use the command
+
+/hs addmember <yourname>
+
+After that you are a member of the region and can break and set blocks.
+
+When you are not the owner of a settlement you can use the above method to get build permissions in the region cube. _notice:_ You are not a member or owner in realms !
+
