@@ -23,6 +23,12 @@ __**Importend is the position.**__ The builder cleanup an area of 49x49x21 block
 This process need some time, because the builder clean up the area and also cleanup every building area.
 When you are in hurry you can start multiple colonists. They work also when nobody observe them.
  
+When you founded the settlement , you should setup the managment signs. For this step see lesseon [[settlement managment|settlement managment]].  The settler will automatically begin to produce the goods each day. They give it to the warehouse after a working day in the evening.
+A settlement build with a colonist is self-contained. They work and will happy.
+
+But with only one settlement, there is no trade possible so build up to 5 settlements in different biomes to get the different benefit. This will pushup the trade.
+
+
 
 
 
