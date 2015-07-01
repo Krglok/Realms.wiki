@@ -20,7 +20,7 @@ The simpliest way to set up your first settlement as admin is to create a coloni
 
 _**Importend is the position.**_ The builder cleanup an area of 49x49x21 blocks to build the necessary buildings in.
 
-__Hint:__ So you can build in underground!
+**Hint:** So you can build in underground!
 
 This process need some time, because the builder clean up the area and also cleanup every building area.
 When you are in hurry you can start multiple colonists. They work also when nobody observe them.
