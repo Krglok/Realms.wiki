@@ -48,3 +48,12 @@ When you are not the owner of a settlement you can use the above method to get b
 The available commands you can see on:
 * [[Player commands|Commands]]
 * [[Admin commands|Admin Commands]]
+
+You can set a [ACQUIRE] sign on the outerside of a home. so the player can buy a home in the settlement.
+Then the player get a member of the settlement and and can break and set blocks.
+
+When a NPC is the owner of a settlement, the player can get enough reputation to take over the ownership of a setlement. You can prevent this when you set yourself or a other admin as the owner.
+
+Remember all new founded settlements are in the kingdom 0. This means in no Kingdom.
+
+
