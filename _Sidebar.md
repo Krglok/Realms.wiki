@@ -18,6 +18,7 @@
  * [Concept Lehen] (https://github.com/Krglok/Realms/wiki/concept-of-Lehen)
 * [[Admin Docu|Admin Docu]]
  * [[Colonist building|colonist building]]
+ * [[Settlement managment|settlement managment]]
 * [Player Docu] (https://github.com/Krglok/Realms/wiki/Player-Docu)
   * [[Playerstart|Player Start]]
   * [[Player Tech 1|Player reach Techlevel 1]]
