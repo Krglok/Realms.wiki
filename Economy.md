@@ -12,7 +12,7 @@ The settlements and NPC use money to buy and sell items. You can call it what ev
 
 Each NPC need 1 food per day to do not starve. This make him not happy only make him full.
 
-The money are produced by the settlements. Therefor they give Valuables (GOLD, EMERALD, DIAMOND) to the bank and get money (coins). That is the reason the settlement is very happy when you give them valuables.
+The money are produced by the settlements. There for they give Valuables (GOLD, EMERALD, DIAMOND) to the bank and get money (coins). That is the reason the settlement is very happy when you give them valuables.
 Valuables can not be produced, they must be found in the world.
 When the money is low in a settlement, the manager get some valuables from the warehouse and give then to the bank and get money for them. Because Minecraft has no coins the money is only virtually existing.
 
