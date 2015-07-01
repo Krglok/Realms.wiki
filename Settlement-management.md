@@ -7,7 +7,7 @@ A sign has a command word in the first line. The word is wrapped by <[> <]> brac
 
 ![INFO sign for a settlement](http://dev.bukkit.org/media/images/70/607/RealmsSign.png)
 
-<RightClick> on the sign and the information are shown in the chat.
+__RightClick__ on the sign and the information are shown in the chat.
 
 
 [INFO] , show the global info of the settlement.
