@@ -46,5 +46,5 @@ After that you are a member of the region and can break and set blocks.
 When you are not the owner of a settlement you can use the above method to get build permissions in the region cube. _notice:_ You are not a member or owner in realms !
 
 The available commands you can see on:
-* [Player commands|Commands]]
+* [[Player commands|Commands]]
 * [[Admin commands|Admin Commands]]
