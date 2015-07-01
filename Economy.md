@@ -16,3 +16,5 @@ The money are produced by the settlements. There for they give Valuables (GOLD, 
 Valuables can not be produced, they must be found in the world.
 When the money is low in a settlement, the manager get some valuables from the warehouse and give then to the bank and get money for them. Because Minecraft has no coins the money is only virtually existing.
 
+Like any good trader the npc buy cheap and sell expensive. The prices not very from settlement to settlement. This feature is too complex and requires additional cost and price calculation. Also it requires a local or individual pricelist for every settlement.
+
