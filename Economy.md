@@ -6,7 +6,7 @@ Therefore, it is important that the Admin expand a settlement that produces thes
 
 It is also necessary a settlement with enough money so equip the player can also sell their goods. The trade comes about only when several settlements are present. These should be located in different biomes.
 
-The settlements and NPC use money to buy and sell items. You can call it what ever you want. But important is the realtion of money per basic consumption items, price of food.
+The settlements and NPC use money to buy and sell items. You can call it what ever you want. In my imagine this is a silvercoin.  But important is the relation of money to basic consumption items, the price of food.
 
 1 money = 3 food (WHEAT) = 0,33 money/item
 
