@@ -8,13 +8,13 @@ After completion of the trade transaction, the buyer picks up the goods from the
 
 The trader has only a limited capacity to caravans for transportation. This restricts its trading activity.
 
-A settlement without Trader building _**1)**_ has 5 caravans.
+A settlement without Trader building has 5 caravans.
 * The Trade Manger sells goods per order of 100 pieces .
 * The Trade Manager sells goods per order with max. 100 Thaler .
   *Both conditions are checked and automatically distributed to several orders.
 * The price of valuable goods ( Valuables ) has an extra cost of 25%.
 * The maximum transport capacity is limited to 1762 items ( 1 box ) .
-* The trader is a special building and must be built separately.
+* The trader is a special building _**1)**_  and must be built separately.
 
 ####Trade Market
 
