@@ -11,10 +11,13 @@ On the test server i use the three following biome types to setup special settle
 * FOREST , for wood production and later needed coal production
 * MOUNTAIN , for mining production
 
+_Hint:_ It is not import which real biome u select. The plugin scan the real biomename for the phrase inside the name.
+
+
 The PLAIN settlement , has a large benefit in food production. therefor ist can suplly the other 2 settlements in food production. With a large amount of wheat production you can have COWSHED to produce leather. That is needed for military units. But it need for the FARMHOUSE a constant supply of WOOD_HOE.
 Also here can be setup a SHEPHERD for WOOL production.
 
-The Forest settlement , has a large benefit in LOG production. This is necessary for many different materials and items. Like : 
+The FOREST settlement , has a large benefit in LOG production. This is necessary for many different materials and items. Like : 
 * WOOD, STICK, DOOR, CHEST
 * COAL
 * WOOD_HOE, WOOD_PICKAXE, WOOD_SWORD
