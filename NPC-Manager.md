@@ -7,4 +7,5 @@ They are a little like an AI but in most cases simplified. They follow the rules
 * ProductionManager , control the production preferences 
 * MapManager , control the automatic position handling. At the moment of the regiment.
 
-All these Manager have a visual representation, the Elder NPC. Without the managers the settlement can not survive in the world. The npc will starve and die. So the Managers are immortal at the moment to guarantee 
+All these Manager have a visual representation, the Elder NPC. Without the managers the settlement can not survive in the world. The npc will starve and die. So the Managers are immortal at the moment to guarantee the settlement can survive.
+The rules of the managers are hardcoded at this time. 
