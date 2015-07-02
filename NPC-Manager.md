@@ -1,0 +1,10 @@
+There are several Managers in the plugin. They control the npc and their activitys.
+They are a little like an AI but in most cases simplified. They follow the rules and give commands to each other or an npc.
+
+* SettleManager , control is the watchdog of the settlement
+* BuildManager , control and realize the automatic building
+* TradeManager , control the buy and selll activities of the settlement
+* ProductionManager , control the production preferences 
+* MapManager , control the automatic position handling. At the moment of the regiment.
+
+All these Manager have a visual representation, the Elder NPC. Without the managers the settlement can not survive in the world. The npc will starve and die. So the Managers are immortal at the moment to guarantee 
