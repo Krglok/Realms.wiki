@@ -31,7 +31,7 @@ More information found  separated in section:
 * [Player Interaction]
 * [Player commands]
 * [Reputation]
-* [Beginner instruction]
-* [Help]
+* [[Playerstart|Player Start]]
+
 
 For concept description [read](https://github.com/Krglok/Realms/wiki/settlement) the descrition for the player and admin
