@@ -33,3 +33,4 @@
    * [Building HOME](https://github.com/Krglok/Realms/wiki/building home)
  * [[Techlevel|Techtree]]
  * [[Production|Production]]
+ * [[NPC Manager|NPC Manager]]
