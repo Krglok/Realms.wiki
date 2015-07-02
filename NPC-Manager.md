@@ -1,5 +1,7 @@
 There are several Managers in the plugin. They control the npc and their activitys.
 They are a little like an AI but in most cases simplified. They follow the rules and give commands to each other or an npc.
+The managers have a internal delayloop and execute only 1 action per second. So the server load are minimized.
+This is very important for the build manager and the trade manager.
 
 * SettleManager , control is the watchdog of the settlement
 * BuildManager , control and realize the automatic building
@@ -14,7 +16,10 @@ The rules of the managers are hardcoded at this time.
  * Supply the settlers
  * convert request from manager to command
 * BuildManager 
- * 
+ * check required material in warehouse
+ * check position
+ * clean buildingarea
+ * set block according to buildplan
 * TradeManager 
 * CraftManager 
 * MapManager 
