@@ -28,17 +28,16 @@ Buy an apartment building, he is then derSiedlung inhabitants.
 Takeover of the settlement, it is then the OWNER of the settlement.
 
 A mechanism for the further development of the player installed, which is directly connected with the functions of the settlements.
-This ACHIEVEMENTS be gesammeln by the player and then to build better and better building. At the Achivements the building rights (permission) are coupled. The permission are managed automatically by the plugin and need not be forgiven. The achivements are stored in a technology tree and divided into different Levl.
+This ACHIEVEMENTS be earn by the player and then to build better and better building. On the techlevel the achivements and  the building rights (permission) are coupled. The permission are managed automatically by the plugin and need not be forgiven. The achivements are defined in a technology tree and divided into different level.
 In parallel, there is a production tree illustrating and defining dependencies of each building. Thus, a further development of the NPC settlements are executed. This means the NPC are smarter and expand their settlements themselves and expand. This is a preparation for Phase 3 and provide guidance for the player.
 
-The player creates a regiment
-Create regiments and fill with soldiers
-Regiments into position (move / Camp)
-Attack on a settlement
+The player can create a regiment and fill with soldiers. Then command the regiments into position (move / Camp) and attack a settlement for raid.
 
 The regiments are built in a fief. The warfare is thus shifted to the nobility (NOBLE). The number of regiments from the nobility (NOBLE LEVEL) dependent.
 For this purpose, it is necessary to build within the fief soldiers (units). The administration and the functions of the fief, thus considerably extended.
-The NPC fief get your own AdelsNPC with its own lifecycle. A feud can recruit NPC and use for their own management or trained as soldiers. A feud has to pay his NPC and supply. So it is not a slave ndienst, but a desirable job. The supply of the feud is fetched from the tributary or own settlements of the noble. For example, are the NPC needed.
+
+The NPC fief get his own noble NPC with its own lifecycle. A feud can recruit NPC and use for their own management or trained as soldiers. A feud has to pay his NPC and supply. So it is not a slave, but a desirable job. The supply of the feud is fetched from the tributary or own settlements of the noble. For example, are the NPC needed.
+
 Likewise, for the supply of the regiments when they are outside of the feud.
+
 A fief must be able to build their own military buildings to form and be able to accommodate the soldiers. For this purpose, a builder (BUILDER) is required in a settlement
-is recruited.
