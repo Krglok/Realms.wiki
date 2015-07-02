@@ -41,7 +41,7 @@ _Hint :_  You can show your settlement names on a dynmap with the command /realm
 
 A basic HAMLET is self-contained but you should expand some settlement to have needed resources or material on the global market.
 
-Therefor is the lesson [[settlement specialization|Settlement specialization]] that based on my test server. I know this do not be the ultimate truth on any server , but i want to give you some ideas for your realm server.
+Therefor is the lesson [[settlement specialization|Settlement specialization]] that based on my experience with the test server. I know this is not the ultimate truth on any server , but i want to give you some ideas for your realm server.
 
 
 
