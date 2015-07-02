@@ -6,6 +6,14 @@
  * [Phase 3](https://github.com/Krglok/Realms/wiki/phase3)
  * [Objects](https://github.com/Krglok/Realms/wiki/objects)
  * [History](https://github.com/Krglok/Realms/wiki/history)
+* [[Admin Docu|Admin Docu]]
+ * [[Colonist building|colonist building]]
+ * [[Settlement management|settlement management]]
+ * [[Settlement specialization|settlement specialization]]
+* [Player Docu] (https://github.com/Krglok/Realms/wiki/Player-Docu)
+  * [[Playerstart|Player Start]]
+  * [[Player Tech 1|Player reach Techlevel 1]]
+  * [[Player Tech 2|Player reach Techlevel 2]]
 * [NPC](https://github.com/Krglok/Realms/wiki/npc)
  * [NPC lifecycle](https://github.com/Krglok/Realms/wiki/npclifecycle)
 * [Settlement](https://github.com/Krglok/Realms/wiki/settlement)
@@ -17,14 +25,6 @@
  * [[NPC Manager|NPC Manager]]
 * [Lehen] (https://github.com/Krglok/Realms/wiki/Lehen)
  * [Concept Lehen] (https://github.com/Krglok/Realms/wiki/concept-of-Lehen)
-* [[Admin Docu|Admin Docu]]
- * [[Colonist building|colonist building]]
- * [[Settlement management|settlement management]]
- * [[Settlement specialization|settlement specialization]]
-* [Player Docu] (https://github.com/Krglok/Realms/wiki/Player-Docu)
-  * [[Playerstart|Player Start]]
-  * [[Player Tech 1|Player reach Techlevel 1]]
-  * [[Player Tech 2|Player reach Techlevel 2]]
 * Appendix
  * [Player commands](https://github.com/Krglok/Realms/wiki/commands)
  * [Admin commands](https://github.com/Krglok/Realms/wiki/Admin commands)
