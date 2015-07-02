@@ -4,7 +4,7 @@ The player are respawn. Mostly they lost there inventory but not the buildings a
 
 But i think no risk no fun. So i plan to realize some risk for player when died. 
 * lost the noble rank
-* lost the ownrship of settlements, regiments and lehen
+* lost the ownership of settlements, regiments and lehen
 * lost reputation in the settlements. The basis for there interaction in the settlemnt(s)
 * lost knowledge. The achivements and build permissions.
 
