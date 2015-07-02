@@ -35,3 +35,5 @@
 02.23.2015 Individual Unit and Raider Regiment with automatic control (simple AI)
 
 01.05.2015 Redesign of settlement, regiment and lehen to incorporate extended materialtransport and trading. Extending of colonist blueprint due to lack of workplaces for the individual npcs. Otherwise they strárve and die. The settlements are orphaned.
+
+01.06.2015 Redesign of Lehen. Extend the feudal commands
