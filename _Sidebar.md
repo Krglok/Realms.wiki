@@ -14,6 +14,7 @@
  * [[Settlement HAMLET|Settlement HAMLET]]
  * [Hamlet Blueprint] (https://github.com/Krglok/Realms/wiki/Hamlet-Blueprint)
  * [Settlement types] (https://github.com/Krglok/Realms/wiki/Settlement-types)
+ * [[NPC Manager|NPC Manager]]
 * [Lehen] (https://github.com/Krglok/Realms/wiki/Lehen)
  * [Concept Lehen] (https://github.com/Krglok/Realms/wiki/concept-of-Lehen)
 * [[Admin Docu|Admin Docu]]
@@ -33,4 +34,3 @@
    * [Building HOME](https://github.com/Krglok/Realms/wiki/building home)
  * [[Techlevel|Techtree]]
  * [[Production|Production]]
- * [[NPC Manager|NPC Manager]]
