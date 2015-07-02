@@ -4,9 +4,9 @@ The members of an empire can share resources and units. This is important insbes
 
 The player's Settlements are fair game as long as they do not belong to a kingdom. Once you belong to a realm of the looters come only very rarely the settlement of the player.
 
-The NPC getsteuerten settlements should be able to develop further. Depending on where they are located on the biomes and as the financial opportunities. The bsherigen tests have shown that NPC settlements can certainly get rich.
+The NPC controlled settlements should be able to develop further. Depending on where they are located on the biomes and as the financial opportunities. The  tests have shown that NPC settlements can certainly get rich.
 
-The NPC_Siedlungen to form their own military units and defense.
+The NPC settlements must form their own military units and defense.
 
 The NPC fief to support and defend their settlements militarily.
 
