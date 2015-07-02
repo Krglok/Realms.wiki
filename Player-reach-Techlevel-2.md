@@ -7,7 +7,7 @@ Yes, you are right, you must build the buildings you get the permissions for wit
 
 The carpenter is quite simple as the before created buildings. But its necessary for get enough workplaces and resources for your settlement. so, create a [[CARPENTER|Building CARPENTER]] building.
 
-The [[HALL|Building HALL]] building is more complex, because you need some new blocks, the BOOKSHELF. So you must handle to get paper and books. Additional you need many signs to place them in the HALL is information center for your settlement.
+The [[HALL|Building HALL]] building is more complex, because you need some new blocks, the BOOKSHELF. So you must handle to get paper and books. Additional you need many signs to place them in the HALL as information center for your settlement.
 
 Also you need some more reagents. In this case iron_ingot.
 
