@@ -9,7 +9,7 @@ The Lehen can create regiments. The number of regiments based on your noble rank
 Noble rank andLehen
 *   Commoner / no lehen
 *   Knight / Lehen_1
-*   Eral / Lehen_2
+*   Earl / Lehen_2
 *   Lord / Lehen_3
 *   King / Lehen_4
 
